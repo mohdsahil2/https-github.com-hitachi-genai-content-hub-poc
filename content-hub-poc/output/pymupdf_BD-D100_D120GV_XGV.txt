@@ -1,0 +1,4213 @@
+Instruction Manual
+Washer Dryer
+Front Loading
+Model
+BD-D120XGV
+BD-D100XGV
+BD-D120GV
+BD-D100GV
+Thank you for purchasing a Hitachi front loading Washer 
+Dryer.
+■  Please read this Instruction Manual carefully for proper 
+operation of the machine.
+■ Please keep this Instruction Manual for future reference.
+For household use only
+Contents
+Preparation for use
+Environmentally Friendly Waste Disposal ...
+2
+Hints and Tips for Eco-friendly Washing .....
+2
+Parts and Accessories ...................................
+3
+Safety Instructions .........................................
+4
+Precautions for using the wireless 
+LAN function ...................................................
+7
+How to Install the Washer Dryer ...................
+10
+Control Panel and Display .............................
+16
+Use with smartphones ...................................
+19
+Before You Start Washing .............................
+26
+Operation
+How to Use the Washer Dryer .......................
+27
+Control your Washer Dryer with 
+your Smartphone ............................................
+29
+How to View the App ......................................
+30
+When the "NEW" symbol appears in the 
+App version information ................................
+31
+Checking the MAC address ...........................
+32
+How to put the detergent and softener .........
+33
+Program Overview ..........................................
+36
+How to Use the Washer Dryer Program .......
+40
+Maintenance
+Convenient Usage ..........................................
+45
+In Case of Emergency ....................................
+48
+Care and Maintenance ...................................
+49
+Troubleshooting .............................................
+60
+Error Codes .....................................................
+69
+Speciﬁcations .................................................
+70
+EN
+3CS, ASIA
+ONLY
+
+2
+Environmentally Friendly Waste Disposal
+Disposing of the packaging
+The shipping package has protected your new washer dryer on its way to your home. All materials are 
+ecologically harmless and recyclable. Please contribute to a better environment by disposing of packaging 
+materials in an environmentally conscious manner.
+Ask your dealer about current means of disposal.
+ Risk of choking!
+Do not let children play with packaging and associated parts.
+Risk of choking on plastic ﬁlm and collapsible boxes.
+Disposing of your old appliance
+Old appliances are not worthless rubbish. Environment-conscious recycling can reclaim them to valuable 
+new materials.
+ Risk of death!
+Unplug the power plug from appliances you are no longer using. Cut off the power cord and dispose of it 
+with the plug.
+Destroy the lock on the door. To prevent playing children from being trapped and endangered, ensure that 
+the door locking mechanism is disabled.
+If you wish to discard this product, please contact your local authorities or dealer and ask for the correct method 
+of disposal.
+Hints and Tips for Eco-friendly Washing
+■ Keep to the load limit of each program.
+■ Your washer dryer automatically adjusts the operating time and amount of water of each program 
+depending on the load.
+■ You only need to use the Prewash options if your laundry is heavily soiled.
+■ Add detergent according to the degree of soiling, laundry size and water hardness, and follow the 
+detergent manufacturer’s instructions.
+■ Using the Cotton program with water temperature at 60ºC setting instead of the Cotton program with 
+water temperature at 90ºC will save energy, and will remove ordinary stains. Better still, in areas where 
+the temperature is high, you can remove ordinary stains without using hot water by setting ‘Cold’ 
+programs for more economically friendly operation.
+ CAUTION
+This symbol shows that the Operation Manual should
+be read carefully.
+
+3
+Parts and Accessories
+Door Handle
+Drain Hose
+Lighting
+(For model : 
+BD-D120XGV/
+BD-D100XGV)
+Door Lock
+Adjustable Feet (4 pcs.)
+Drain Cover
+Power Cord
+Drain Filter
+Drain Tube
+Emergency 
+Door Lock Release
+Filter Cover
+Dispenser
+For model : BD-D120XGV/BD-D100XGV
+Max.600ml
+Fabric Softener Dispenser
+Powder Detergent/Powder 
+Bleach/Liquid Detergent 
+Dispenser
+Fabric Softener Dispenser for 
+the Auto dosing function
+Liquid Detergent/Liquid Bleach
+Dispenser for the Auto dosing 
+function
+Liquid Detergent/Fabric Softener Cover
+Dispenser
+For model : BD-D120GV/BD-D100GV
+Fabric Softener Dispenser
+Powder Detergent/Powder Bleach/
+Liquid Detergent Dispenser for 
+Prewash
+Powder Detergent/Powder Bleach/
+Liquid Detergent Dispenser for 
+Main Wash
+(* Do not use liquid detergent into
+the Main Wash dispenser when 
+using the Prewash program.)
+Packed-In Accessories
+Either type of water supply hose is packed in 
+by the demand of different area.
+Hose Guide
+(1 piece)
+Spanner
+(1 piece)
+Cover Caps
+(4 piece)
+Water Supply Hose & 
+One-touch Joint
+Water Supply Hose 
+(Screw Type)
+
+4
+Safety Instructions
+This washer dryer is designed for home use only.
+Before operating the washer dryer, please read these safety instructions carefully.
+■ This appliance is intended to be used in household and similar applications.
+– staff kitchen areas in shops, ofﬁces and other working environments.
+– farm houses.
+– by clients in hotels, motels and other residential type environments.
+– bed and breakfast type environments.
+– areas for communal use in blocks of ﬂats or in launderettes.
+ WARNING
+Issues which could cause death or serious injury.
+General safety
+■ Do not dismantle, repair or modify the appliance.
+ 
+Æ This could cause malfunction, ﬁre, electric shock or injury.
+ 
+Æ For repair, please contact your local service center.
+■ Do not put ﬁre sources or anything inﬂammable in or near the washer dryer (gas, diesel, petrol, thinner, 
+alcohol or clothes stained with these substances).
+ 
+Æ This could cause an explosion or ﬁre.
+■ Do not pour water on the machine when it is running.
+ 
+Æ This could cause an electric shock.
+■ Do not climb on the washer dryer.
+ 
+Æ This may cause injury.
+■ Do not put heavy objects on the washer dryer.
+ 
+Æ This may damage the surface of the worktop.
+■ It is a malfunction if the drum is still rotating when the door is open. In this case never touch the drum 
+nor laundry inside and stop using the washer dryer immediately, and contact your local service center 
+for repair.
+■ This appliance is not intended for use by persons (including children) with reduced physical, sensory or 
+mental capabilities, or lack of experience and knowledge, unless they have been given supervision or 
+instruction on how to use the appliance safely.
+Installation
+■ The installation of the appliance should be done by the manufacturer’s dealer or service agent.
+ 
+Æ If the installation, test run and inspection of the appliance are not carried out following the installation 
+method outlined in these instructions, the manufacturer is not liable for any accident or damage 
+caused.
+■ Do not install in a damp place such as a bathroom or a place exposed to rain.
+ 
+Æ Risk of ﬁre, electric shock, current leakage or product damage.
+■ Do not install on a board with castors or an unstable surface.
+ 
+Æ This may cause injury or malfunction due to abnormal vibration.
+■ Do not use a plug adapter to convert 3 pins to 2 pins. (The washer dryer must be grounded)
+ 
+Æ This could cause an electric shock.
+■ The opening must not be obstructed by carpeting when the washer dryer is installed on a carpet 
+ﬂoor.
+■ If the washer dryer is to be connected to the water mains, please use new water supply hose.
+■ WARNING: The washer dryer must not be supplied through an external switching device, such as a 
+timer, or connected to a circuit that is regularly switched on and off by a utility.
+
+5
+Power source and cord
+■ Do not insert the plug with a wet hand.
+ 
+Æ This could cause an electric shock.
+■ Use the rated mains voltage and do not connect another plug at the same socket.
+ 
+Æ Using the washer dryer plug together with other electrical systems may cause overheating in the 
+plug and result in ﬁre.
+■ Clean off all the dust on the plug.
+ 
+Æ A dirty or dusty plug may cause a ﬁre.
+■ Do not use an electric socket or connection which is damaged or loose.
+ 
+Æ This could cause an electric shock or a short circuit which may start ﬁre.
+■ Do not mark, cut, modify, bend or fold the power cable.
+ 
+Æ A damaged power cable could cause ﬁre or an electric shock.
+■ Do not use a mains plug adaptor or an extension cable.
+ 
+Æ This could cause overheating which may cause a ﬁre.
+■ If the power supply plug is damaged, it must only be replaced by the authorized service agent or 
+repairing shops appointed by the manufacturer in order to avoid a hazard.
+Child safety
+■ Keep packaging out of reach of children and babies.
+ 
+Æ Danger of suffocation.
+■ Do not let children climb onto the washer dryer or open the drum door, and do not leave a box or chair 
+near the washer dryer which could enable children to climb onto it.
+ 
+Æ This may cause injury.
+■ Children should be supervised to ensure that they do not play with the washer dryer.
+ CAUTION
+Issues which could cause injury or damage your belongings
+General safety
+■ If there is a water outage or you remove the water supply hose and reattach it, turn off the tap and press 
+the Start/Pause button, then turn on the tap slowly after 40 seconds.
+ 
+Æ Air pressure could damage the washer dryer if there is a lot of air in the water pipe.
+■ Regularly check to conﬁrm that the union nut of the water supply hose is tightened.
+ 
+Æ A loose nut may cause a water leak.
+■ Remove the plug from the socket and turn off the water tap if you don’t use the machine for a long time.
+
+6
+Safety Instructions (Continue)
+Use
+■ All transport bolts must be removed before using the washer dryer.
+ 
+Æ They may cause abnormal vibration or failure.
+■ Check inside the drum before Operating.
+ 
+Æ Make sure that small pets do not climb into the drum.
+■ Do not wash waterproof items such as raincoats, wet suits, ski suits, sleeping bags, cushions, pillows, 
+shoes, etc.
+ 
+Æ The washer dryer may not work properly, or the items may cause injury or damage the machine.
+■ Do not operate without the detergent dispenser.
+■ Do not use tap water hotter than 40ºC.
+ 
+Æ If the temperature of mains water is high, the drying performance may deteriorate.
+■ Do not wash items together with coins, pins or stones.
+ 
+Æ This may damage clothes and the washer dryer, and cause a water leak. Check inside pockets 
+before washing.
+■ Do not touch the control panel with sharp or pointed objects.
+■ Be careful when draining hot water.
+■ Do not lean on or put weight on the opened door of the washer dryer.
+ 
+Æ This may cause damage to the washer dryer.
+■ Do not attempt to open the door while it is operating.
+■ Do not put heavy objects, liquid-ﬁlled containers or equipment which produces heat (e.g. oven, rice 
+cooker, etc.) on the washer dryer.
+ 
+Æ This may damage the washer dryer or the surface of the worktop.
+■ Do not insert your ﬁngers or sticks into the hole in the front door lock. It may cause a mulfunction.
+■ Do not install the washer dryer in an area with a temperature above 40°C or near heating equipment. 
+If liquid detergent or fabric softener is still in the dispenser solution may deteriorate. 
+(For model : BD-D120XGV/BD-D100XGV)
+■ Do not dry unwashed items in the appliance.
+■ The washer dryer is not to be used if industrial chemicals have been used for cleaning.
+■ Items that have been soiled with substances such as cooking oil, acetone, alcohol, petrol, kerosene, 
+spot removers, turpentine, waxes and wax removers should be washed in hot with an extra amount of 
+detergent before being dried in the appliance.
+■ Items such as foam rubber (latex foam), shower caps, water proof textiles, rubber backed articles and 
+clothes or pillows ﬁtted with foam rubber pads should not be dried in the washer dryer.
+■ Remove all objects from pockets such as lighters and matches before use the appliance.
+■ Fabric softeners, or similar products, should be used as speciﬁed by the fabric softener instructions.
+■ WARNING: Never stop a washer dryer before the end of the drying cycle unless all items are quickly 
+removed and spread out so that the heat is dissipated.
+Care and maintenance
+■ If detergent, fabric softener or bleach spills on the surface of the machine, clean it up with a damp cloth 
+immediately.
+ 
+Æ The plastic or steel parts of the washer dryer may be damaged.
+■ Do not place heat sources near the washer dryer.
+ 
+Æ This may cause deformation of the machine.
+■ The drain ﬁlter has to be cleaned frequently, if applicable.
+■ The lint must not be allowed to accumulate around the washer dryer.
+■ Clean the bellow, door, glass surface and drum of the washer dryer regularly to prevent lint accumulate.
+
+7
+Please read this manual and the "Safety Precautions" in the instruction manual supplied with this product 
+to ensure correct usage. The following precautions are to be observed to prevent injury to the user or other 
+persons or property damage. Please read the precautions in this manual carefully before using the product 
+correctly.
+■ The following indications classify and dictate the degree of harm or damage that may result from 
+improper use of the product without observing the indicated information. Please note that we are not 
+responsible for any injury or damage that may result from not following these instructions.
+Examples of picture displays
+The "prohibited" content is what you 
+must not do.
+These are the "instructions" that you will 
+be asked to carry out.
+ WARNING
+The information in this column indicates that 
+death or serious injury may occur.
+WARNING
+About the wireless LAN function (Remote control via wireless LAN function)
+prohibited
+ 
+z Do not use near automatic doors or other automatic control devices.
+The radio waves from the wireless LAN may affect the automatic control equipment. This may 
+lead to malfunctions.
+ 
+z Do not use it in a room with medical electrical equipment.
+The radio waves from the wireless LAN may affect the medical electrical equipment - this may 
+lead to malfunctions.
+instructions
+ 
+z Keep cardiac pacemakers away from the device.
+Radio waves from a wireless LAN may affect the operation of a cardiac pacemaker.
+If you have a cardiac pacemaker, please consult your doctor before using this device.
+Precautions for using the wireless LAN function
+We shall not be liable for any damage caused by misuse, malfunction, or any other failure of this product by 
+you or any third party, except to the extent that we are legally liable for such damage.
+Use this product as a general wireless LAN device in your home.
+This product collects operating history and fault history for the following purposes. This product will not be 
+used for any other purpose.
+We use this information to:
+● Develop and improve our services and quality.
+● Improve our customer service for repair or advice.
+● For more information on how we use your personal information, please see the App's terms of use.
+You can ﬁnd the terms of use when you ﬁrst start the App or click on the "Menu" button.
+■ Built-in wireless LAN adapter
+This product contains radio equipment that has been certiﬁed for radio stations for low-power data 
+communication systems by the Radio Wave Law. It is unnecessary to apply for a radio station license, nor 
+is it necessary for the telecommunications carrier to conduct an inspection. The following actions may be 
+punishable by law.
+● Dismantling or modifying the wireless LAN adapter built into the product.
+● Removing the nameplate or the conformity marking of the built-in wireless equipment.
+
+8
+Precautions for using the wireless LAN function (Continue)
+■ Wireless LAN Router
+● Connection to all wireless LAN routers and wireless LANs in residential environments cannot be 
+guaranteed.
+● Radio reception may be lost or interrupted in buildings made of concrete, steel, or metal, near 
+obstacles, or near devices that use the same frequency band (2.4GHz band) (such as Bluetooth® 
+devices and computer peripherals).
+● The communication standard must be one of the IEEE802.11b/g/n (2.4GHz band only).
+5 GHz band communication standards are not supported.
+● Connect this product to the internet via a router.
+This product cannot be directly connected to the communication lines (including public wireless 
+LAN) of telecommunication carriers (mobile communication companies, ﬁxed-line communication 
+companies, Internet providers, etc.).
+■ Radio waves and Radio Interference
+Speciﬁcation of the communication method
+ 
+Wireless LAN IEEE802.11b/g/n is supported.
+Frequency bands used.
+ 
+ The speciﬁcations for the radio frequency bands used by this product are as follows (These are shown 
+on the nameplate)
+The frequency band used (2.4GHz)
+Modulation methods (DSSS and OFDM)
+Radio interference distance (less than 40m)
+Availability of frequency change
+(All bandwidths can be used, and the bandwidth of the
+mobile identiﬁcation device can be avoided)
+In the frequency band in which this product is used, industrial, scientiﬁc, and medical equipment as well 
+as premises radio stations for mobile identiﬁcation (licensed radio stations) and speciﬁed low-power radio 
+stations (unlicensed radio stations) used in factory production lines, etc., and amateur radio stations 
+(licensed radio stations) are in operation.
+1  Before using this product, make sure that there are no radio stations for mobile identiﬁcation, 
+speciﬁed low power radio stations, or amateur radio stations operating nearby.
+2  In the unlikely event that this product causes harmful interference to a mobile identiﬁcation radio 
+station, immediately change the frequency of use, or stop emitting radio waves. Consult with 
+the consultation service counter for advice on connecting to a smartphone or network to avoid 
+interference, such as the installation of partitions.
+3  If any other problems arise involving harmful radio interference from this product to speciﬁed 
+low-power radio stations for mobile identiﬁcation or amateur radio stations, please contact the 
+consultation service counter for advice on connecting to a smartphone or network.
+Use of this product in the following locations may result in unstable communication:
+● Dismantling areas where magnetic ﬁelds, static electricity, or radio waves are generated (including 
+microwave ovens.)
+● Around devices that use the same frequency band (2.4GHz band) as this product (Bluetooth® 
+devices, PC peripherals, etc.)
+● Places covered with metal objects that can easily reﬂect radio waves.
+■ Security
+● When using a wireless LAN device, regardless of the encryption settings, there is a possibility that the 
+device will be intercepted due to its use of radio waves.
+● Please use a wireless LAN router conﬁgured to use WPA2 or WPA (TKIP or AES) encryption.
+● The wireless LAN function uses radio waves to exchange information between this product and a 
+wireless LAN router. It has the advantage of allowing free LAN connections within the range of radio 
+waves. Unauthorized persons may intercept the communication contents since the radio waves can 
+reach anywhere within the range of the product, including obstacles (such as walls).
+● Do not connect to devices or networks that you are not authorized to use when setting up the wireless 
+LAN function.
+● When disposing of the product or transferring it to a third party, please erase all registered information 
+as described in the instruction manual included with the product.
+● If the product is transferred from a third party, please erase all registered information in the instruction 
+manual supplied with the product to prevent unauthorized access by a third party.
+
+9
+■ Pairing with a smartphone
+● Do not connect to devices or networks that do not have security measures when setting up the 
+wireless LAN function.
+● In unforeseen circumstances, data stored inside smartphones or other external devices paired with 
+this product may be damaged or lost.
+Please ensure your data is backed-up, in the event of an emergency.
+● In no event will we be liable for any damage to or loss of data stored in the smartphone or other 
+external device or for any connected device's failure in connection with this product.
+● In the event of a temporary loss of communication, the transmission of settings and the status of use 
+may not be updated.
+Please check the communication status while Operating.
+● Depending on the type of smartphone or wireless LAN router, the communication sensitivity, 
+communication distance, and communication time may vary. Please check the communication 
+conditions before use.
+● We are not responsible for any damage caused by the wireless LAN function, excluding the event of 
+any defects to the product.
+■ App Functionality
+● The screens and illustrations in this manual are only for illustrative purposes and may differ from 
+actual conditions.
+● The contents of this service and functions are subject to change due to version upgrades of the 
+application.
+We reserve the right to suspend the service without notice.
+You must agree to the App's Terms of Use and Privacy Policy before using the App.
+● The App is not guaranteed to work on all smartphones and may be unstable or not work properly on 
+some models.
+● Please set the wireless LAN function of the washer dryer to "On (The wireless LAN function)" to begin 
+use the application.
+The factory default setting is "On (The wireless LAN function)".
+■ Export Controls
+If this product is exported, please check the relevant foreign export laws and regulations, such as the 
+Foreign Exchange and Foreign Trade Act and the US Export Administration Regulations, and take the 
+necessary procedures.
+■ Trademarks
+The names of other companies, products, and services mentioned in this document and the instruction 
+manual supplied with this product are the trademarks or registered trademarks of their respective owners. 
+The "TM" and "®" marks are not shown in the text.
+1. "iPhone" is a trademark of Apple Inc. registered in the US and other countries. The trademark 
+"iPhone" is used under license from Apple Inc., Ltd. "App Store" is a service mark of Apple Inc. 
+2. "Google Play", "Google Play logo" and "Android" and trademarks or registered trademarks of 
+Google LLC. 
+3. Wi-Fi® is a registered trademark of Wi-Fi Alliance®. 
+4. Wi-Fi® Protected SetupTM, WPATM, WPA2TM are trademarks of Wi-Fi Alliance®. 
+5. Bluetooth® is a registered trademark of Bluetooth SIG, Inc. 
+6. iOS is the Apple Inc. OS name. iOS is a registered trademark or trademark in the United States and 
+other countries of Cisco Systems, Inc. or its afﬁliates and is used under license.
+7. In addition, various names, company names, product names, etc., described in this manual are 
+trademarks or registered trademarks of respective companies. And "TM" and "®" marks are not 
+described in some parts of the text.
+■ Software Licensing
+The software incorporated in this product consists of several independent software modules: the company's copyright 
+and third parties. The product also contains software modules developed or created by the company, subject to the 
+company's ownership and intellectual property rights and accompanying documentation. These software modules and 
+accompanying documentation are the company's property and are protected by copyright and other laws. This product 
+also contains software modules that are licensed as open-source software. The software module has a separate copyright 
+holder and other rights, and is provided as it is because it is licensed free of charge. The software modules are provided 
+without warranty of any kind, either express or implied, to the extent permitted by applicable law. To the extent permitted 
+by applicable law, the company shall not be liable for or bear the costs of any damage arising from the use of the software 
+module or its service (including loss of data, loss of accuracy, incompatibility with other programs, etc.).
+For further information on the terms and conditions of use of this software module, please refer to the following URL Since 
+it is a regulation by a third party other than our company, the original (English) will be posted.
+For Singapore Æ https://kadenfan.hitachi.co.jp/app/sgp/cs-en/license.html
+For Hong Kong Æ https://kadenfan.hitachi.co.jp/app/hkg/ct-en/license.html
+For information on how to obtain this software module and about inquiry, please visit the following URL
+For Singapore Æ https://www.hitachi-homeappliances.com/sg/contact/index.html
+For Hong Kong Æ https://www.hitachi-homeappliances.com.hk/en/contact_us/index.html
+
+10
+How to Install the Washer Dryer
+● The symbol M is for checking whether you install the washer dryer correctly.
+Safety Instructions
+ 
+M The washer dryer is heavy. Use caution when lifting it.
+ 
+M When lifting the washer dryer, do not hold the door or adjustable leg. Lift the washer dryer with two 
+persons holding the bottom by one hand and the back of the washer dryer by the other hand.
+ 
+M Frozen hoses may tear/burst. Do not install the washer dryer in areas where there is a risk of freezing, 
+or outdoors.
+ 
+M If the power supply plug is damaged, in order to avoid hazard, it must only be replaced by an authorized 
+service agent or repair shop appointed by the manufacturer.
+ 
+M Make sure to earth the unit. Failure to earth the unit may cause electric shock if an electric leak takes 
+place.
+Dimensions
+ 
+ 
+W:600 mm
+D:650 mm
+Maximum door opening angle 110°
+H:850 mm
+Where to install the washer dryer
+ 
+M Install the appliance on a ﬂat hard ﬂoor to avoid excessive vibration and noise.
+ 
+M Do not install the unit in humid places such as a bathroom or places that are exposed to wind and rain.
+ 
+M Keep the minimum installation distance from the walls to prevent abnormal sound and vibration.
+ 
+M For neater installation under the counter, check the height of internal measurement before ﬁtting and 
+adjust to the appropriate height with the adjustable feet.
+ 
+Æ Page 14 : How to Install the Washer Dryer (Level Adjustment).
+* Distance above installation under the counter case
+(Sides)
+At least 20 mm
+(Sides)
+At least 20 mm
+*(Above)
+At least 30 mm
+(Back)
+At least 50 mm
+Make the inner 
+edge of the 
+door equal with 
+the edge of the 
+counter.
+
+11
+● The symbol M is for checking whether you install the washer dryer correctly.
+Removing the transport bolts
+ 
+M Remove the four transport bolts using the spanner (P. 3; Packed-In Accessories). After that, insert the 
+cover caps at these positions.
+ 
+M The transport bolts must always be removed before using the washer dryer for the ﬁrst time and must 
+be retained for any subsequent transport (e.g. when moving).
+20-25 mm.
+Do not remove these hose holders.
+Remove the 
+transport bolt out 
+20-25 mm.
+Then use your hand 
+to pull straight out.
+Insert the
+cover caps
+* Wear gloves before removing the transport bolts to prevent injury.
+Hose and cable length
+● Connection on the left side
+•  Optimum Water Pressure :
+(0.03-0.8 MPa)
+• Use cold water from the tap
+Water Supply Hose
+max 100 cm
+min 60 cm
+Water Drain Hose (Approx. 82 cm)
+Power Cord
+Power Supply (220-240V 50Hz)
+● Connection on the right side
+Power Supply (220-240V 50Hz)
+Power Cord
+Water Supply Hose
+Water Drain Hose (Approx. 142 cm)
+min 60 cm
+max 100 cm
+
+12
+How to Install the Washer Dryer (Continue)
+● The symbol M is for checking whether you install the washer dryer correctly.
+Connecting the water supply
+● Water supply hose
+ 
+M Optimum water pressure is 0.03-0.8MPa.
+ 
+M Do not connect to the mixer tap of an unpressurised hot-water apparatus.
+ 
+M Use a horizontal tap.
+Horizontal tap
+Extension tap
+Square tap
+M  Connect the water supply hose to the rear panel of the washer dryer.
+Make sure that the rubber seal is inside the hose connector.
+Hose connector
+Rubber seal
+* Model with SCREW TYPE water supply hose.
+min. 10 mm
+  M  Firmly connect the water supply hose to the tap, and check connection points
+for water-tightness.
+* Model with ONE TOUCH JOINT water supply hose.
+1. Untighten the upper connector screw.
+Upper connector
+Rubber packing
+Middle connector
+Fixing screw
+●  In case the diameter of the tap is large, remove 
+the guide plate.
+Guide plate
+Connector
+2.  Push the upper connector up till the rubber 
+packing is in tight contact with the tap. 
+Then tighten the 4 screws.
+Rubber packing
+Upper connector
+Middle connector
+● Turn the middle connector so that there is 
+no water leak.
+3.  Connect the water supply hose to the middle 
+connector, pushing the plate down.
+Middle connector
+Water supply hose
+● To separate the water supply hose from the 
+middle connector, turn off the tap, and then 
+pull the inlet hose down, pushing the plate 
+down.
+
+13
+● The symbol M is for checking whether you install the washer dryer correctly.
+ 
+M Make sure that the union nut between the water supply hose and main unit is tightly screwed.
+ 
+M Turn the tap on to check if the water supply hose is properly connected before starting. If it is loosely 
+connected, water leakage may occur.
+● Drain hose
+ 
+M The drain hose should be placed higher than 60 cm above and not higher than 100 cm above the ﬂoor.
+If the drain outlet is lower than 60 cm, a joint pipe is 
+necessary (additional part, sold at a specialist outlet). 
+Secure the drain hose to prevent from slipping out from 
+joint pipe.
+60~100 cm
+Joint pipe
+ 
+M Do not bend, twist, crush or pull out, bend or step on the drain hose. Use the hose guide to prevent the 
+drain hose from kinking.
+ 
+M Do not detach the drain hose from the rear panel of the washer dryer.
+Drainage into a wash basin (Using the packed-in hose guide) :
+– Secure the drain hose to prevent it from slipping out of the wash 
+basin.
+– The wash basin outlet must not be sealed by a plug.
+– When water is being pumped out of the washer dryer, check that 
+the water drains away quickly enough.
+Drainage into a siphon :
+– Secure the connection point with 24-40 mm φ hose clip 
+(Sold at a specialist outlet).
+
+14
+How to Install the Washer Dryer (Continue)
+● The symbol M is for checking whether you install the washer dryer correctly.
+Connecting the power
+ 
+M Connect the washer dryer to an alternating current via a correctly installed earthed socket only.
+ 
+M The mains voltage must correspond to the voltage speciﬁcation on the washer dryer.
+ 
+M Connection speciﬁcations as well as the required fuses are stipulated on the washer dryer nameplate.
+ 
+M Do not plug the washer dryer into an extension lead or power strip with multiple sockets.
+Level Adjustment
+ 
+M All four adjustable feet must be ﬁrmly on the ground. The washer dryer must not wobble.
+ 
+M Check the alignment of the washer dryer with a spirit level, and adjust the feet if it’s not aligned.
+Loosening 1
+Elevating
+Lock nut
+Adjustable leg
+Loosen the lock nut by unscrewing in the arrow 
+direction 1 then stabilize the unit with the 
+adjustable feet.
+Tightening 2
+Lock nut
+After adjustment, tighten the lock nut by screwing 
+it in the arrow direction 2.
+Metal base plate
+Tighten the lock nut until 
+it reaches the metal base 
+plate.
+Adjustable leg is not over 
+25 mm.
+
+15
+Checking after installation
+After installation is completed, perform a trial operation following the procedure below and conﬁrm
+that there is no unusual sound or water leakage and that water drains smoothly.
+Trial Operation Procedure
+1. Gradually turn on the tap. 
+You can thus prevent sudden rise in water pressure being applied to the washer dryer.
+2. Press the Power On-Off button to switch power on.
+3. Press and hold the Delicate program and the Spin button together at least 3 seconds.
+"777" appears on the display.
+4. Press the Start/Pause button to start operation.
+After trial operation cycle of water supply, wash, drain, spin and dry which takes about 6 minutes in 
+total, starts and finishes automatically.
+5. While the operation, check that there is no water leakage, no abnormal 
+sound and no abnormal vibration. For example, whether water can drains 
+smoothly or dryer sound is not abnormal.
+If any abnormal sound or vibration is found, check the Service 
+center.
+Locations to be checked in the trial operation
+■ Check if there is no any water leakage at the following 
+locations when performing the trial operation after installation.
+ 
+1  Connection between the water tap and the one-touch joint.
+ 
+2  Connection between the one-touch joint and the water supply hose.
+ 
+3  Connection between the water supply hose and the washer dryer.
+ 
+4  Drain hose connections.
+If any of the following conditions or other abnormalities occur,
+immediately pull out the power plug to prevent an accident and
+contact your local service center.
+■ The washer dryer does not operate when you switch power on.
+■ The power cord has cracks.
+■ There are abnormal vibrations and sounds during operation.
+■ There is a smell of burning.
+Before the ﬁrst wash
+Select the Cotton program with water temperature at 60ºC setting and allow the unit to wash without 
+clothing.
+This will remove residues and water that may have been left in the drum during manufacturing.
+Customer Service
+In case of malfunction of the washer dryer, please check these Operating & Installation instructions 
+carefully before you call for repair services.
+If you are unable to identify or solve the problem, please contact your local service center.
+Before calling, make a note of the model name, serial no. and purchase date of your washer dryer.
+You can ﬁnd the model name and serial no. on the label attached to the inside of ﬁlter cover.
+Model Name : XX-XXXXXX
+Serial No : 
+XXXXXXXX
+1
+2
+3
+4
+
+16
+Control Panel and Display
+NOTICE
+● Directly touch the buttons on the Control Panel with your bare ﬁnger.
+● If you ﬁnd water drops, detergent or other foreign substances on the Door Glass, please clean them 
+up with a dry cloth.
+16
+For model: BD-D120XGV/
+BD-D100XGV
+For model: 
+BD-D120XGV/
+BD-D100XGV
+Control Panel: BD-D120XGV
+1   Power On/Off button
+Press and hold this button 1 sec to switch power on and off. If no program is selected or 
+no button is pressed for 20 minutes, the washer dryer automatically switches itself off.
+(For model : BD-D120XGV/BD-D100XGV. In the case of selecting the unit to be in 
+the remote status If no program is selected or no button is pressed for 23 hours, the 
+washer dryer automatically switches itself off.)
+2  Start/Pause button
+Press this button to start or pause a program. When the machine is paused for over 
+1 hour, the washer dryer automatically switches itself off.
+(When the machine is paused during the drying process for over 15 minutes, the 
+washer dryer automatically switches itself off.)
+* During the drying process, if the temperature inside the drum is high, it will not be 
+possible to pause.
+* If the temperature inside the drum is high, a cool down process is performed to 
+lower the temperature inside the drum by automatically operating the fan for safety. 
+It cannot be paused during the cool down process.
+3  Program button
+Press this button to select the program.
+4  Timer button
+Let you program a wash in advance sine 2 to 24 hours later. The 
+ symbol is shown 
+on the display.
+5  Prewash button
+Child Lock (Hold3s)
+Prewashes heavily soiled items before the main wash.
+The 
+ symbol is shown on the display. Pour the powdered detergent into the 
+dispenser 
+.
+* This unit cannot be used Prewash program if the Auto dosing function is not 
+enabled. (For model BD-D120XGV/BD-D100XGV)
+Child lock: To prevent accidental operation by children, this disables the operation 
+buttons, and also locks the door. Press the Prewash button for 3 seconds to 
+activate this option. The 
+ symbolis shown on the display. Press Prewash button 
+for 3 seconds again to cancel the child lock. 
+6  Rinse Count button
+Rinse Hold (Hold3s)
+Can increase and decrease the number of rinses for washing. While you press this 
+button, the number of rinses and the 
+ symbol is shown on the display.
+Rinse Hold : Laundry remains in the last rinse water without progressing to the 
+ﬁnal spin cycle to prevent the clothes from wrinkling. Press the Rinse Count button 
+for 3 seconds to activate this option. The 
+ symbol is shown on the display.
+To unload, select the Spin program from the Special Program and set the spin 
+speed to No spin(No), the machine will only drain the water.
+
+17
+7  Time Dry button
+Enables timed drying setting from 30 minutes to 2 hours. While you press this button,
+drying time and the 
+ symbol is shown on the display. If display show nothing,
+it mean that drying time is automatic.
+* When you want to use this function, you must set the operation mode to Wash/Dry 
+mode or Dry mode.
+8  Spin button
+Enables spin speed setting from No Spin(No) to a maximum speed of 1600 rpm.
+● No spin(No): Spin is cancelled, and the water is drained out only. 
+Recommended for delicate fabrics.
+9  Water Temp. button
+Enables temperature setting from cold up to 90ºC. When you select cold, the (Cold) 
+symbol is shown on the display and the heater switches off.
+10 Memory button
+Allows you to store a customized wash cycle which you use frequently. The 
+ 
+symbol is shown on the display.
+11  Auto Self Clean button
+Automatically cleans the outside of the tub and the inside of the outer tub to keep 
+the washer dryer clean. The setting is switched off at the time of shipment from the 
+factory. Once it is switched on, the 
+ symbol is shown on the display. And the 
+Auto Self Clean function operates every time you do your laundry. 
+12  LED Multifunction display
+Displays all cycle information, remaining time and error codes.
+A  Door lock.
+ 
+The door is locked when the 
+ symbol is on or blinks.
+B  Excessive foam in the drum.
+ 
+ Washing time is prolonged due to the washer dryer will be pouring in extra water 
+to remove excessive foam.
+ 
+ *This is not a malfunction. Remaining time may be turned back when 
+The 
+ symbol is shown on the display so that operation is completed in a 
+longer time than the remaining time displayed at the start.
+C  Imbalance in the drum.
+ 
+ Washing time is prolonged due to the washer dryer will be correcting imbalance 
+by rotating the drum.
+ 
+ *This is not a malfunction. Remaining time may be turned back when 
+The 
+ symbol is shown on the display so that operation is completed in a 
+longer time than the remaining time displayed at the start.
+D  Timer option.
+E   Child Lock option.
+ 
+ All buttons are disabled except the Power On/Off button and the door is locked 
+when the 
+ symbol is on.
+F  Prewash option.
+G  Rinse Hold option.
+ 
+ Final spin is cancelled and water is not drained, so the laundry remainsin the 
+last rinse water.
+H  Rinse Count option.
+I   Remaining time of the program (shows ‘Time Left’), remaining time until timer 
+operation is completed (shows ‘h’), and error codes.
+(Page 69 : Error Codes)
+ *If the drying does not ﬁnish as scheduled and the operation time is extended, 
+the remaining time is displayed as "10" and blink. The display will continue until 
+the clothes are dry and the operation will be extended.
+
+18
+Control Panel and Display (Continue)
+J   Time Dry option.
+K   Spin speed.
+ 
+ No spin(No) : Spin is cancelled and rinsed water is drained in Rinse process 
+only.
+L  Water temperature.
+ 
+The (Cold) symbol is on when the heater is off (Cold setting).
+M  Progress indicator.
+ 
+ Shows which phase of the program is operating. The following symbols blink 
+while each phase is running, and go off as each phase ends.
+ 
+ Prewash.
+ 
+ Main Wash.
+ 
+ Rinse.
+ 
+ Spin.
+ 
+ Dry.
+13  Fabric Softener button
+ 
+ 
+ For model :
+BD-D120XGV
+BD-D100XGV
+Press this button when want to put fabric softener into tub automatically during 
+washing process. This function cannot operate in the Tub Wash, Hot Tub Wash, 
+and Spin.
+When you want to change the input amount Æ page 34
+14  Liquid Detergent button
+ 
+ 
+ For model :
+ 
+ 
+BD-D120XGV
+ 
+ 
+BD-D100XGV
+Press this button when want to put liquid detergent into tub automatically during 
+washing process. This function cannot operate in the Tub Wash, Hot Tub Wash, 
+and Spin.
+When you want to change the input amount Æ page 34
+15  Remote button
+ 
+ 
+ For model :
+ 
+ 
+BD-D120XGV
+ 
+ 
+BD-D100XGV
+Press this button when you want to operate the washer dryer from a smartphone 
+application.
+16  Reload
+ 
+*You can add fabric when the 
+ symbol is shown on the display. Available before 
+the water become high level and the temperature up to 55°C
+17 Wash/Dry Mode button
+You can select 3 operating modes: Wash mode, Dry mode and Wash/Dry mode by 
+pressing this button repeatedly.
+Wash mode
+Wash/Dry 
+mode
+Dry mode
+18 Dry Option button
+Enables to add option of "Low Temp." or "Extra dry".
+ Low Temp.: Enables low temperature drying for less clothes damage.
+  Extra Dry: Enables dried more ﬁrmly than usual. Use when you feel that the 
+dryness is weak.
+*When you want to use this function, you must set the operation mode to Wash/Dry 
+mode or Dry mode..
+
+19
+Use with smartphones
+About the App function
+■ What is App functionality?
+By pairing this product with your smartphone, you can control and check your washer dryer’s status from 
+your smartphone.
+Pairing is done once and does not need to be repeated every time you use the machine.
+● Concierge function to support operation settings
+– After selecting the type of clothes and daily activities involved, such as sports and gardening, the 
+system will guide you to the recommended program.
+– You can set up and run the operation from the list of programs.
+You can make a reservation for a program or download a program.
+● Notiﬁcation settings for notiﬁcations on the go and at home.
+Notiﬁcations are sent to your smartphone when the unit is ﬁnished running or when it is time to clean 
+the tub.
+● Remote function for checking operation status
+You can check the operation status and change the scheduled end time of the scheduled operation from 
+a distance.
+● Support function for viewing operating instructions
+If you are unsure how to operate your washer dryer, you can view the instruction manual.
+● Update the washer dryer’s software to the latest version.
+■ Environment requirements
+Internet Connection
+You will need to sign up for an always-on broadband connection with your provider (internet service 
+provider). Dial-up and smartphone tethering are not available.
+There is a wireless LAN router installed.
+● Please use a wireless LAN router that can be conﬁgured for encryption methods WPA2 or WPA (both 
+TKIP or AES).
+● The router must be compatible with either IEEE802.11b/g/n (2.4GHz band only).
+We do not support the 5GHz band communication standard.
+● Mobile routers are not guaranteed to work.
+Have a compatible smartphone.
+● Please use an Android or iOS (iPhone) smartphone.
+Smartphones that do not support the wireless LAN function cannot be used.
+Tablet devices are not guaranteed to work.
+Please check the following website or the code on the right for compatible OS versions.
+https://www.homeappliances.hitachi.com/global/app/wash/series02/
+Connection diagram
+Wireless LAN router
+Body
+Smartphone
+Smartphone
+Smartphone
+Internet
+connection
+equipment
+Other
+Wireless
+LAN
+Network service
+● Please Note: You are responsible for the communication costs required to connect to the Internet, 
+download applications, and operate the product from your smartphone.
+● If no communication between the product and the wireless LAN router is established, the product will be 
+"unconnected", and you will be unable to operate the machine from your smartphone.
+Take caution when moving the washer dryer or the wireless LAN router.
+● Up to ﬁve smartphones can control one washer dryer. Immediately after another person has operated 
+the machine, it will be temporarily inactive.
+
+20
+Use with smartphones (Continue)
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the 
+application is updated.
+1. Install the application on your smartphone.
+Install the Hitachi Washer application.
+(hereinafter Dedicated the "Application")
+Android
+Open “Google Play”
+iPhone
+Open “App Store”
+You can install the application from the website below.
+https://www.homeappliances.hitachi.com/global/app/wash/series02/
+The application is free of charge, but you will be charged for downloading and using the application.
+The communication costs are the responsibility of the subscriber of the smartphone used. For instructions 
+on how to install the application, please refer to your smartphone's user manual.
+2. Open the application and read the "Terms of Use" carefully.
+After installing the application successfully. Open the application and read the ‘Terms of Use’ carefully, 
+then click to accept the terms of use.
+Step 1
+Read the "Terms of use" 
+carefully.
+Step 2
+If you accept the terms of use.
+Tap the square to mark it.
+Step 3
+Tap "Next".
+3. Register a new member and log in.
+Register a new member and login to use the application.
+●●●●●●●●
+●●●●●●●●
+Step 2
+Enter your email, set a 
+password and conﬁrm it.
+Step 3
+Select a country
+or region.
+Step 4
+Tap "Conﬁrm".
+Step 5
+Check registrationinformation.
+Tap "Send" An email veriﬁcation code will 
+then be sent to your email address.
+Step 1
+Tap “Sign up".
+Hitachi Washer
+
+21
+●●●●●●
+●●●●●●●●
+Step 8
+Tap "Complete".
+Step 7
+Tap "Done".
+Step 10
+Tap "Login".
+Step 9
+After registration is complete.
+Enter your email and password
+to login.
+Step 6
+Enter the 
+email 
+veriﬁcation
+code.
+4. Connect your smartphoneto a wireless LAN router. 
+From the application screen, go to the Wi-Fi settings screen on your smartphone and connect your smartphone to 
+the wireless LAN router.
+● The operation and setting screen on your smartphone may vary depending on the model and operating system.
+● Make sure that the SSID of the wireless router you select in the Wi-Fi settings on your smartphone is in 
+the2.4GHz band.
+● Choose a wireless LAN router connected to the place where the washer dryer is installed.
+● The SSID of your wireless LAN router is the name that appears in the Wi-Fi settings of your smartphone.
+● If you do not know the SSID and password of your wireless LAN router (depending on your wireless LAN 
+router, it may be written as "encryption key" or "security key"). Please refer to the instruction manual of the 
+wireless LAN.
+*******
+*******
+*******
+*******
+*******
+Step 1
+If "Wi-Fi setting" is off, 
+switch it to "ON".
+Wi-Fi setting screen on smartphone.
+Step 2
+Select the SSID of the wireless 
+LAN router to which you want to 
+connect your washer dryer.
+5. Proceed to connect (pairing) the washer dryer to your smartphone.
+There are 2 ways to connect (pairing) the washer dryer to your smartphone:
+● Simple connection Æ (page 22 -23).
+● Manual connection Æ (page 24-25).
+Step 2
+If you have select "Simple connection"
+Æ (page 22 -23).
+Step 1
+Tap "Pairing"
+Step 2
+If you have select "Manual connection"
+Æ (page 24 -25).
+When pairing fails. Æ (page 60).
+
+22
+Use with smartphones (Continue)
+Connecting (pairing) with your smartphone.
+Simple connection
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the 
+application is updated.
+1
+Operate the application on the smartphone.
+Check the wireless LAN router to which your smartphone is connected to. Follow the on-screen 
+instructions to make sure your router is connected.
+*********
+Step 1
+Tap "Pairing".
+Step 3
+Make sure the 
+SSID of your 
+wireless LAN 
+router is
+displayed.
+Step 4
+Tap "Next".
+Step 5
+Press the Easy Connect button
+on your wireless LAN router.
+Step 6
+Tap "Next"
+Then follow the instructions for
+operate the washer dryer.
+Step 2
+Tap "Simple
+connection".
+2
+Operate the washer dryer.
+1  Press 
+ to turn on the power.
+2  Press 
+ and hold for more than 3 seconds.
+● There will be 3 digits illuminate in the remaining time display Ex) 
+.
+3  Press 
+ 1 time.
+● 
+ will illuminate in the remaining time display.
+4  Press 
+● 
+ will blink.
+*You cannot enter pairing mode while the communication lamp 
+ is blinking, as it is 
+preparing for communication.
+Please wait until the lamp on or off.
+
+23
+3
+Operate the application on the smartphone.
+Please wait a moment while the pairing process is completed. Follow the on-screen instructions 
+to set the name of the unit and the user name.
+Please wait until
+"
+" on both 
+steps.
+Step 3
+Set reminder.
+Step 4
+Tap "Next".
+Step 6
+Tap "Setup completed".
+Step 5
+Set the standard amount
+of liquid detergent and
+fabric softener.
+Step 2
+Tap "End".
+Step 1
+Set the unit name and user name
+(Half-width symbols, such as*, /,
+and ( cannot be used and number
+of words should br within 16 
+characters.)
+The "Simple connection" setup is complete.
+
+24
+Use with smartphones (Continue)
+Connecting (pairing) with your smartphone.
+Manual connection
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the 
+application is updated.
+1
+Operate the application on the smartphone.
+Ensure that your smartphone is connected to the wireless LAN router to which the washer dryer 
+is connected to.
+*********
+••••••••
+*********
+Step 1
+Tap "Pairing".
+Step 3
+Make sure the 
+SSID of your 
+wireless LAN 
+router is
+displayed.
+Step 4
+Tap "Next".
+Step 5
+Enter your
+router password.
+Step 6
+Tap "Next"
+Then follow the instructions for
+operate the washer dryer.
+Step 2
+Tap "Manual
+connection".
+2
+Operate the washer dryer.
+1  Press 
+ to turn on the power.
+2  Press 
+ and hold for more than 3 seconds.
+● There will be 3 digits illuminate in the remaining time display Ex) 
+.
+3  Press 
+ 2 times.
+● 
+ will illuminate in the remaining time display.
+4  Press 
+● 
+ will blink.
+*You cannot enter pairing mode while the communication lamp 
+ is blinking, as it is 
+preparing for communication.
+Please wait until the lamp on or off.
+
+25
+3
+Operate the application on the smartphone.
+Follow the on-screen instructions to connect your smartphone to the washer dryer.
+When the following screen is displayed in the application, go to the Wi-Fi setting screen of your 
+smartphone and select the SSID of the washer dryer (Example : Model name_******).
+● The operation and setting screen on your smartphone may vary depending on the model and 
+operating system.
+● It may take a while until the SSID of the washer dryer itself "Model name_****** " is displayed.
+If it does not appear, please turn off the Wi-Fi setting on your smartphone and then turn it back 
+on.
+*******
+*******
+*******
+*******
+*******
+Step 1
+Exit the application
+and go to the Wi-Fi
+setting screen of
+your smartphone.
+Step 2
+Select the SSID of the washer 
+dryer (Model name_******)
+then return to the application.
+Wi -Fi setting screen on smartphone.
+4
+Operate the application on the smartphone.
+Please wait a moment while the pairing process is completed. Follow the on-screen instructions 
+to set the name of the unit and the user name.
+Step 1
+Setthe unit name and user name
+(Half-width symbols, such as*, /,
+and ( cannot be used and number
+of words should br within 16 
+characters.)
+Step 2
+Tap "End".
+Step 3
+Set reminder.
+Step 5
+Set the standard amount
+of liquid detergent and
+fabric softener.
+Step 6
+Tap "Setup completed".
+Step 4
+Tap "Next".
+Please wait until
+"
+" all 4 steps 
+are marked.
+The "Manual connection" setup is complete.
+
+26
+Before You Start Washing
+Preparation of the washing
+■ Remove any foreign objects (coins, safety pins, etc.).
+■ Use a washing net when you wash delicate clothes (knit products, lingerie, etc.).
+■ Zip up and brush sand out of pockets and collars.
+■ Brush pet hair out of laundries.
+Sorting of the laundry
+■ Sort the laundry according to the type of fabric and care label symbol (cottons, mixed ﬁbers, synthetics, 
+wool, hand wash, etc.).
+■ Do not wash too small amount of laundry such as only a pair of jeans.
+ 
+Æ This may result in insufﬁcient spin performance.
+■ Separate colored and white items.
+ Risk of injury!
+Washing the following items may cause injury or malfunction due to abnormal vibration :
+– Waterproof items such as a wet suit, ski suit, etc.
+– Anti-slip treated items with rubber bottoms such as a doormat.
+– Cushions, pillows, shoes, etc.
+Detergents and additives
+■ Use the amount of detergent recommended on the detergent package. The type and amount of 
+detergent depends on the type of fabric, load size, degree of soiling and hardness of the water used.
+Use less detergent if :
+– you wash a small load.
+– the laundry is slightly soiled.
+■ Too much detergent can result in excess foam formation which reduces rinse efﬁciency or may cause a 
+water leak.
+■ Depending on the detergent brand, detergent may remain undissolved when the water pressure is low, 
+or when the water temperature is low.
+ 
+Æ Page 55 : Care and Maintenance (Cleaning the detergent dispenser).
+■ Do not use liquid detergent input Dispenser Main Wash when using the Prewash option. (For model 
+BD-D120GV/BD-D100GV)
+■ If use Prewash program. Please on Auto dosing function, washer dryer will appropriate input amount is 
+automatically (For model BD-D120XGV/BD-D100XGV)
+■ The detergent and any additives must be poured into the appropriate dispenser.
+ 
+Æ Page 3 : Parts and Accessories (Detergent Dispenser).
+■ Pour in the detergent before you press the Start/Pause button. If you add the Prewash option, pour 
+detergent into both dispensers (
+) before starting.
+■ For bleaching, use bleaches that are suitable for washer dryers.
+■ For water softener and limescale removal agents, follow the instructions on the package.
+■ For using laundry detergent and fabric softener When using the function Auto dosing
+Æ Page 33 : How to put the detergent and softener
+Washing with different degrees of soiling
+■ Lightly to normally soiled 
+:  No washing options (Prewash) are necessary for more 
+eco-friendly operation.
+■ Heavily soiled 
+:  Select Prewash as an option for better washing results.
+
+27
+How to Use the Washer Dryer
+1
+Sort and load the laundry
+■ Sort the laundry according to type of fabric, care label symbol, color and degree of soiling.
+Æ Page 26 : Preparation of the washing.
+■ Do not exceed the maximum load.
+■ Close the door. Take care not to trap any items of clothing between the door and rubber 
+seal.
+2
+Press the Power On/Off button to switch power on
+■ If no program is selected is pressed for 20 minutes, the washer dryer automatically switches 
+itself off. Press the Power On/Off button again to turn power on.
+3
+Select and adjust the program
+■ Select the operating mode with the Wash/Dry Mode button.
+■ Select a program with the Program button.
+■ The duration of the selected program is shown on the display as a guide. Actual washing 
+time may vary depending on the conditions.
+■ Use the option buttons to set additional functions.
+Æ Page 16 : Control Panel and Display.
+Æ Page 36 : Program Overview.
+■ If you select the wrong program by mistake, reselect the washing program.
+4
+Add detergent into the detergent dispenser
+■ The detergent and any additives must be ﬁlled into the dispenser correctly.
+Æ Page 33 : How to put the detergent and softener
+* There is no need to add detergent and softener in Dry mode.
+
+28
+How to Use the Washer Dryer (Continue)
+5
+Press the Start/Pause button
+■ The washer dryer starts to detect laundry amout, before setting the wash time.
+■ The wash time displayed on the remaining time indicator varies according to the conditions.
+Æ Page 16 : Control Panel and Display.
+■ Once a program starts, settings cannot be changed except for the spin speed setting of 
+programs other than the Duvet/Spin/Tub Wash/Rinse & Spin/Wool(*)/Hot Tub Wash(*)/
+Outdoor(*) programs.
+* Download program for BD-D120XGV/BD-D100XGV.
+Pausing a program.
+Press the Start/Pause button. The washer dryer switches itself 
+off if it is not restarted within 1 hour. Switch the power on and the 
+program starts again from the beginning.
+* During the drying process, if the temperature inside the drum is 
+high, it will not be possible to pause.
+* If the power is turned off and the temperature inside the drum 
+is high the next time it is turned on, a cool down process 
+is performed to lower the temperature inside the drum by 
+automatically operating the fan for safety. It cannot be paused 
+during the cool down process.
+Adding clothes part way 
+through a wash.
+*You can add fabric when the 
+ symbol is shown on the display. 
+Available before the water become high level and the temperature 
+up to 55°C
+Press the Start/Pause button to pause the selected program. 
+The door lock is automatically released after about 5 seconds 
+when the water level and temperature are safe. You can then 
+open the door and add your clothes. Close the door and press 
+the Start/Pause button again to restart the program.
+* Note: It is not recommended to add a large amount of clothes 
+as the washer dryer ﬁrst measures the load size to determine 
+optimum operation.
+Terminating a program.
+Press the Start/Pause button, and press the Power On/Off button 
+to switch power off. Then press the Power On/Off button again 
+and select the Spin program to drain remaining water in the drum 
+and spin-dry the laundry.
+6
+Program ends
+■ The buzzer sounds when the program ends.
+By pressing the Special Program button for 3 seconds, (After press Power On/Off button) 
+There is a reception sound and if you press and setting will be set. Setup until you get the 
+sound you want.
+■ The washer dryer automatically switches itself off when the program ends.
+
+29
+Control your Washer Dryer with your Smartphone
+To remotely control your washer dryer from your smartphone, please follow the steps below.
+If pairing has not been completed, the machine cannot be set to remote control standby. Æ (P.63)
+Put the remote control in standby
+1
+Operation of the washer dryer
+Close the door.
+Press 
+ to switch on
+ Wait for the communication lamp 
+to light up.
+Please wait while the light is ﬂashing as it is preparing 
+for communication.
+Door
+2
+Press 
+Each press changes the display and allows you to make changes.
+The display and sound indicate when the setting is complete.
+Lights off
+No setting - "Beep"
+(To release the remote-control
+standby state)
+Lights on
+With setting - "Bleep"
+(To set the remote-control
+standby state)
+● When the remote-control standby mode is set, ｢ 
+ 」 (Symbolic "Door lock") lights up to prevent the door 
+or lid from being opened and the door or lid is locked.
+● When the communication lamp is ﬂashing, the remote-control standby mode cannot be set because 
+ communication is being prepared.
+● The remote-control standby mode is automatically released when the power is switched off or the 
+operation is ﬁnished.
+● When the remote-control standby mode is set, the power is automatically turned off after 23 hours of 
+inactivity.
+
+30
+How to View the App
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the 
+application is updated.
+How to view the initial screen
+The screen display and other information in the application may change as the application is updated.
+For detailed instructions, please refer to the in-App instructions.
+"Menu" button
+"Menu" button Tap to bring 
+up the menu, where you can 
+change or check your settings.
+● Included is: connection 
+settings, notiﬁcations, 
+version information, terms 
+of use, copyright information 
+and logout.
+"Select function" button
+By selecting the icon for each 
+function, you can switch 
+between Top Page, Concierge, 
+Status check, Support and Set.
+Name of the Washer Dryer
+The name of the connected washer 
+dryer is displayed. The name of the 
+washer dryer can be changed using 
+the "Menu" button.
+Status of the Unit
+The status of the unit is displayed.
+If you tap the button while the 
+announcement is being displayed, 
+the details of the notiﬁcation will be 
+displayed.
+There is a "notiﬁcation
+display".
+There is no "Notiﬁcation"
+display.
+Notice displays
+● 
+ Top Page
+Displays Favorite program used programs.
+● 
+ Concierge
+You can set up and run a program from the program list.
+You can also make a reservation for a program or download a program.
+● 
+ Status Check
+You can check the operating status of your washer dryer from your smartphone.
+● 
+ Support
+You can view instruction manual, About wireless LAN function, How to maintenance, Announcement 
+display and Contact us
+● 
+ Setting
+Changing the notiﬁcation setting, Liquid Detergent/Fabric Softener Standard amount Setting, 
+Convenient Usage and History List.
+
+31
+When the "NEW" symbol appears in the App version information
+When the "NEW" symbol is displayed in the version information of the application, you can update the washer dryer's software.
+● The update cannot be carried out when the power is off, during operation or during a reservation.
+● If you update the software or application, the contents of the update may differ from those described in this manual.
+● The update will take approximately 10 to 15 minutes.
+● During the update, you cannot operate the machine.
+During the update, the bar on the remaining time display of the washer dryer will turn 
+round and round.
+Depending on the update’s content, the display may turn off and then turn around and 
+around again.
+When the update is ﬁnished, the display will automatically turn off, and the machine will 
+return to standby mode.
+● Please do not turn off the power while updating.
+This may result in the washer dryer not turning on, not being able to run, or not being able to operate from a smartphone.
+Updating the washer dryer's software
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the application is updated.
+1
+Operation of the washer dryer
+Press 
+ to turn it on
+Please make sure that the "Wireless LAN function setting" of the washer dryer is set to "On (The wireless LAN function)"
+Æ Page 46 : Setting of the wireless LAN function.
+2
+Smartphone (App) operation
+Step 1
+Tap the "Menu"
+button.
+3
+Smartphone (App) operation
+Step 2
+Tap on "Version 
+Information".
+Step 3
+Select "Unit Version".
+「NEW｣ will be
+ displayed.
+4
+Smartphone (App) operation
+Step 4
+Select "Update the 
+software".
+If "This is the latest software" is displayed, you do not need to update your software.
+■ If the power is cut off during an update due to a power failure:
+(1)  Ensure that the power has been restored after the power failure, then turn on the power by pressing the 
+ button.
+(2)  Please wait for about 10 seconds without operating the washer dryer or the application.
+If the display does not change to "Updating", the update has been completed successfully, and you can use the washer dryer.
+If the display changes automatically to the updating display: Do not disconnect the power supply plug until the updating is ﬁnished.
+Software Updating
+
+32
+Checking the MAC address
+NOTICE
+● The following illustration is an example of a display. The display screen is subject to change as the 
+application is updated.
+You can check the MAC address of your washer dryer in two different ways.
+If pairing has not been completed
+You can ﬁnd the MAC address of washer dryers that have not been paired follow the steps bellow. 
+Please follow the on-screen instructions.
+Step 1
+Select MAC 
+address check.
+Step 4
+Check the displayed 
+MAC address.
+Step 3
+Tap "Next" to proceed
+to the next screen.
+Step 5
+Tap "OK" to completed.
+Step 2
+Follow the displayed 
+process to change the unit 
+to Paring Mode (Pr2).
+If paring has already taken place
+You can ﬁnd the MAC addresses of a washer dryer that has been paired follow the steps bellow. 
+Step 1
+Tap MENU button.
+Step 2
+Tap "Connection 
+setup".
+Step 3
+Tap "Check the MAC 
+address of the unit".
+Step 5
+Tap "OK" to completed.
+Step 4
+Check the displayed 
+MAC address.
+
+33
+How to put the detergent and softener
+For BD-D120XGV/BD-D100XGV
+Automatic Loading Section
+Pull out the liquid detergent/ 
+fabric softener Dispenser
+Cover
+Softener Inlet
+Powder Detergent /
+Bleach/Liquid 
+detergent 
+Inlet
+Softener Dispenser
+(Capacity: 600 ml)
+Detergent Dispenser
+(Capacity: 1,000 ml)
+What to put in the automatic section
+● Liquid detergent
+ 
+ If you want to add powdered 
+detergent or liquid detergent, 
+please deactivate the automatic 
+loading setting
+● Softener
+ 
+ If you want to add fabric softener, 
+please deactivate the automatic 
+loading setting
+What to put in the manual section
+● Powder detergent
+● Liquid detergent
+● Liquid soap
+● Softener
+● Oxygen Bleach
+ 
+ Put it in bleach along with powder 
+detergent in the detergent 
+dispenser.
+Note.
+Do not add powder detergent, 
+or bleach to the automatic input 
+dispensers.
+Check the liquid level scale with the 
+liquid detergent and fabric softener 
+dispensers installed in the machine 
+and make sure that the liquid level 
+does not exceed the level indicated 
+by the "Max." sign.
+● If the liquid detergent-softener dispenser still contains deteriorated detergent-softener ingredients, there 
+is a risk of blockages in the pathways.
+● Do not use highly viscous detergents/softeners or those that have solidiﬁed or separated into a jelly-like 
+material.
+● If the machine will not be used for a long period of time, it should be cleaned. Otherwise, mildew may 
+occur. Æ (P.55, 59)
+● Condensation may occur in the manual loading section even when the automatic feeder is in use, as 
+water ﬂows through it. This is not a malfunction. If you are concerned about this, please clean it. Æ (P.55)
+For BD-D120GV/BD-D100GV
+Manual Loading Section
+Pull out the powder detergent/
+fabric softener Dispenser
+Powder Detergent/Bleach/Liquid 
+detergent Inlet (for Main Wash 
+program)
+Softener Inlet
+Powder Detergent/Bleach/
+Liquid detergent Inlet 
+(for Prewash function)
+What to put in the manual section
+● Powder detergent
+● Liquid detergent
+● Liquid soap
+● Softener
+● Oxygen Bleach
+ 
+ Put it in bleach along with powder 
+detergent in the detergent 
+dispenser.
+Things to put directly into the 
+drum
+● Gel ball detergent
+● Laundry beads
+● Detergents in tablet, sheet, and 
+cube forms
+Items that cannot be used in a 
+washer dryer
+● Baking soda, otherwise it may 
+cause malfunction.
+● Soap powder (natural oils and 
+fats)
+
+34
+How to put the detergent and softener (Continue)
+The standard amount setting.
+It is necessary to set the standard volume (volume used per 30 L of water) according to the liquid detergent 
+or fabric softener used. Liquid detergent and fabric softener cannot be set at the same time.
+Procedure
+1
+Press 
+ to switch on.
+2
+To set the standard amount of liquid 
+detergent
+Press 
+ for at least 5 seconds.
+To set the standard amount of fabric 
+softener
+Press 
+ for at least 5 seconds.
+*The standard amount is displayed as shown 
+in the display example. (as per fixture)
+At the time or shipment from the factory, the 
+standard amount is set for a water volume of 30 L.
+– For liquid detergent 35 mL
+– For fabric softener 30 mL
+Ex) 
+3
+Check and set the “amount used for 
+30 L of water” written on the container.
+The amount can be set from 10 to 80 ml.
+To reduce the amount, press 
+.
+To increase the amount, press 
+.
+Check the 
+recommended 
+amount of liquid 
+detergent or 
+fabric softener 
+to use.
+If this information is not available, 
+please contact the detergent 
+manufacturer.
+4
+Press 
+ to set up.
+■ When changing the type of liquid detergent or fabric softener
+● Clean the dispenser mounting part of the automatic loading section ﬁrst.
+If different types are mixed together, they can clog the automatic loading section and the channels.
+● Change the standard amount setting for liquid detergent or fabric softener.
+If you run the machine without setting the standard amount of liquid detergent or fabric softener, 
+the laundry may not be easily cleaned, and it may cause darkening or yellowing.In addition, a large 
+amount of bubbles may be generated, which may cause water leakage or overflow from the drain.
+■ How to read the remaining amount of liquid detergent and fabric softener
+"Empty" will flashes when the liquid detergent or fabric softener in the fabric softener dispenser is low.
+Refill with liquid detergent or fabric softener.
+
+35
+Setting and unsetting automatic loading
+Liquid detergent and fabric softener are automatically added every time you wash.
+You can set the amount of liquid detergent or fabric softener by pressing "More" or "Less".
+Procedure
+1
+Press 
+ to turn on the power.
+2
+You can select only "Liquid Detergent" or "Fabric Softener".
+Depending on the setting, it may be deactivated automatically or may not be accepted.
+To set and unset liquid detergent
+Press 
+The display changes with each press.
+Display 
+example
+Auto dosing off
+(Ligth off)
+Set
+(Amount level; Normal)
+(First press)
+Set
+(Amount level; Less)
+(Second press)
+Set
+(Amount level; More)
+(Third press)
+The display changes each time you press
+If you selected the AI wash program, you can choose between "No setting" and "With setting" 
+(Detergent amount: standard) for the automatic loading of liquid detergent.
+"With setting" (more or less detergent) cannot be set as it is adjusted automatically.
+To set and unset fabric softener
+Press 
+The display changes with each press.
+Display 
+example
+Auto dosing off
+(Ligth off)
+Set
+(Amount level; Normal)
+(First press)
+Set
+(Amount level; Less)
+(Second press)
+Set
+(Amount level; More)
+(Third press)
+The display changes each time you press
+3
+Press 
+ to store the settings.
+
+36
+Program Overview
+Program
+Type of Laundry / Notes
+Model / Max Load
+BD-D120XGV/BD-D120GV
+BD-D100XGV/BD-D100GV
+Washing
+Washing-
+Drying
+Drying
+Washing
+Washing-
+Drying
+Drying
+AI Wash
+This is a program for wash your usual 
+laundry.
+12 kg
+8 kg
+(Low Temp. 
+4 kg)
+–
+10 kg
+7 kg
+(Low Temp. 
+4 kg)
+–
+Cotton
+This is a program for your cotton laundry.
+12 kg
+8 kg (**)
+(Low Temp. 
+4 kg)
+8 kg (**)
+(Low Temp. 
+4 kg)
+10 kg
+7 kg (**)
+(Low Temp. 
+4 kg)
+7 kg (**)
+(Low Temp. 
+4 kg)
+Delicate
+This is a program for your delicate laundry 
+with symbol 
+ and 
+.
+3 kg
+–
+–
+3 kg
+–
+–
+Rapid 15
+This is a program for your lightly soiled 
+laundry in a short time.
+2 kg
+–
+–
+2 kg
+–
+–
+60°C Hygiene
+This program used when you want to 
+sterilize cotton laundry or when you want to 
+reduce allergens.
+4 kg
+4 kg
+–
+4 kg
+4 kg
+–
+Wash&Dry60
+This is a program for washing and drying 
+your lightly soiled 4 or less shirts in a 
+short time. The degree of dryness varies 
+depending on the type or material of 
+clothing.
+–
+1 kg
+–
+–
+1 kg
+–
+Air Wash
+This is a program for deodorizing and 
+sterilizing your clothing by blowing warm 
+air.
+–
+–
+1 kg
+–
+–
+1 kg
+Steam Iron
+This is a program that wrinkle and odour 
+removal in 15 minutes for folded clothes.
+–
+–
+0.5 kg
+–
+–
+0.5 kg
+Baby Care (*)
+(For model
+BD-D120XGV/
+BD-D100XGV only)
+This is a program for washing the baby 
+clothes.
+4 kg
+–
+–
+4 kg
+–
+–
+Duvet
+This is a program for blankets and 
+comforters with symbol 
+ or 
+.
+3 kg
+1 kg
+(***)
+1 kg
+(***)
+3 kg
+1 kg
+(***)
+1 kg
+(***)
+Spin
+This program is used when dehydrating 
+wet clothing.
+12 kg
+8 kg
+(Low Temp. 
+4 kg)
+–
+10 kg
+7 kg
+(Low Temp. 
+4 kg)
+–
+Dry Only
+This program is used to dry wet clothes.
+–
+–
+8 kg
+–
+–
+7 kg
+Tub Wash
+This program is used when you are worried 
+about dirt and odors on the drum.
+Please do not put laundry.
+–
+–
+–
+–
+–
+–
+Rinse & Spin (*)
+(When use 
+BD-D120XGV/
+BD-D100XGV 
+Please download the 
+program from the 
+application.)
+This program is used to rinse and spin 
+laundry.
+12 kg
+8 kg
+(Low Temp. 
+4 kg)
+–
+10 kg
+7 kg
+(Low Temp. 
+4 kg)
+–
+(*) is the download program for model BD-D120XGV/BD-D100XGV, please download the program from the application to use.
+(**)  The Cotton program is for cotton clothing. Drying synthetic or blended garments in this program may make the garments less dry. 
+In that case, please ues the AI Wash program or the Dry Only program.
+(***) If you want to wash or dry the blanket not the duvet, if can operate until 3 kg.
+Dry option can be set to 2 types (Low Temp. and Extra Dry).
+Time Dry option can set the drying time from 30 minutes to 2 hours.
+Cotton, 60°C, 1200rpm program cycle is the recommended program cycle for a normal soiled load at the rateed capacity.
+
+37
+Temperature
+Setting
+Spin Setting
+Selectable Options
+Washing
+Washing-
+Drying
+Prewash
+Rinse
+Count
+Rinse 
+Hold
+Timer
+Auto Self 
+Clean
+Wash/Dry Mode
+Dry
+Option
+Time Dry
+Washing Washing-
+Drying
+Drying
+Cold/
+30-90°C
+400-1600 r/min
+No Spin
+1200-1600 r/min
+{
+{
+{
+{
+{
+{
+{
+–
+{
+{
+Cold/
+30-90°C
+400-1600 r/min
+No Spin
+1200-1600 r/min
+{
+{
+{
+{
+{
+{
+{
+{
+{
+{
+Cold/
+30°C/40°C
+400-800 r/min
+No Spin
+–
+–
+{
+{
+{
+–
+{
+–
+–
+–
+–
+Cold/30°C
+400-1200 r/min
+No Spin
+–
+–
+_
+{
+–
+–
+{
+–
+–
+–
+–
+60°C
+400-1600 r/min
+No Spin
+1200-1600 r/min
+{
+–
+{
+{
+{
+{
+{
+–
+{
+{
+Cold/30°C
+–
+1200 r/min
+–
+–
+–
+{
+–
+–
+{
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+{
+–
+–
+40°C
+400-1200 r/min
+–
+–
+{
+{
+{
+{
+{
+–
+–
+–
+–
+Cold/
+30°C/40°C
+1200 r/min
+No Spin
+1200 r/min
+–
+–
+{
+{
+–
+{
+{
+{
+–
+–
+–
+400-1600 r/min
+No Spin
+1200-1600 r/min
+–
+–
+–
+–
+–
+{
+{
+–
+{
+{
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+{
+{
+{
+–
+1200 r/min
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+–
+–
+400-1600 r/min
+No Spin
+1200-1600 r/min
+–
+{
+{
+–
+{
+{
+{
+–
+{
+{
+
+38
+Program Overview (Continue)
+Program
+Type of Laundry / Notes
+Model / Max Load
+BD-D120XGV/BD-D120GV
+BD-D100XGV/BD-D100GV
+Washing
+Washing-
+Drying
+Drying
+Washing
+Washing-
+Drying
+Drying
+Synthetic (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to 
+wash synthetic type laundry.
+4.5 kg
+4.5 kg
+4.5 kg
+4.5 kg
+4.5 kg
+4.5 kg
+Wool
+This is a program for your wool laundry with 
+symbol 
+ and 
+.
+3 kg
+–
+–
+3 kg
+–
+–
+Outdoor (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to 
+wash waterproof clothes such as Gore-Tex.
+3 kg
+–
+–
+3 kg
+–
+–
+Daily 38 (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to 
+wash in a short time.
+5 kg
+–
+–
+5 kg
+–
+–
+Silent (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to 
+wash and dry quietly.
+4.5 kg
+3 kg
+3 kg
+4.5 kg
+3 kg
+3 kg
+Crease Care (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to 
+eliminate wrinkles caused by washing.
+4.5 kg
+–
+–
+4.5 kg
+–
+–
+Stain Care (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used to remove and 
+prevent yellowing and stain of your laundry.
+2 kg
+2 kg
+–
+2 kg
+2 kg
+–
+No Tumble Dry (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to dry 
+the washing tub without rotating it.
+Drying fashionable clothes and shoes is 
+recommended.
+–
+–
+0.5 kg
+–
+–
+0.5 kg
+Tub Dry (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you want to dry 
+the drum.
+–
+–
+–
+–
+–
+–
+Hot Tub Wash (*)
+(For model 
+BD-D120XGV/
+BD-D100XGV only)
+This program is used when you are worried 
+about dirt or odor on the drum.
+Do not put the washing tub cleaner.
+Hazardous gas may be generated.
+–
+–
+–
+–
+–
+–
+(*) is the download program for model BD-D120XGV/BD-D100XGV, please download the program from the application to use.
+Dry option can be set to 2 types (Low Temp. and Extra Dry).
+Time Dry option can set the drying time from 30 minutes to 2 hours.
+Cotton, 60°C, 1200rpm program cycle is the recommended program cycle for a normal soiled load at the rateed capacity.
+
+39
+Temperature
+Setting
+Spin Setting
+Selectable Options
+Washing
+Washing-
+Drying
+Prewash
+Rinse
+Count
+Rinse 
+Hold
+Timer
+Auto Self 
+Clean
+Wash/Dry Mode
+Dry
+Option
+Time Dry
+Washing Washing-
+Drying
+Drying
+Cold/
+30-60°C
+400-1600 r/min
+No Spin
+1200-1600 r/min
+{
+{
+{
+{
+{
+{
+{
+{
+–
+{
+Cold/30°C
+400 r/min
+No Spin
+–
+–
+–
+{
+{
+–
+{
+–
+–
+–
+–
+Cold/
+30-40°C
+800 r/min
+No spin
+–
+–
+{
+{
+{
+{
+{
+–
+–
+–
+–
+Cold/
+30-60°C
+400-1600 r/min
+No spin
+–
+{
+{
+{
+{
+{
+{
+–
+–
+–
+–
+Cold/
+30-90°C
+400-1200 r/min
+No spin
+800-1200 r/min
+{
+{
+{
+{
+{
+{
+{
+{
+–
+–
+Cold/
+30-60°C
+400-1200 r/min
+No spin
+–
+{
+{
+{
+{
+{
+{
+–
+–
+–
+–
+40°C
+400-1600 r/min
+No Spin
+1200-1600 r/min
+–
+–
+{
+{
+{
+{
+{
+–
+{
+{
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+{
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+{
+–
+–
+–
+–
+
+40
+How to Use the Washer Dryer Program
+Using AI Wash
+This washer dryer consists of multiple sensors to sense various washing conditions and automatically 
+control the washing method and operating time according to the type of detergent, type of clothing, water 
+hardness, and other conditions.
+Operation
+Sensing detergent 
+dissolution
+(It detects water hardness, 
+water temperature, cloth 
+volume and detergent type)
+Wash
+(It detects, cloth 
+movement and type 
+of clothing)
+Rinse
+(It detects the 
+degree of rinsing)
+Dehydration
+(It detects 
+the degree of 
+dehydration)
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode or Wash/Dry mode.
+5. Select AI Wash program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+NOTICE
+● For models with "Autodosing" function and this function activated, it is not necessary to ﬁll detergent, bleach 
+and fabric softener manually.
+Using Cotton Program 
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode, Wash/Dry mode or Dry mode.
+5. Select Cotton program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Delicate Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode.
+5. Select Delicate program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Rapid 15 Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode.
+5. Select Rapid 15 program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+
+41
+Using 60°C Hygiene Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode or Wash/Dry mode.
+5. Select 60°C Hygiene program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Wash&Dry60 Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash/Dry mode.
+5. Select Wash&Dry60 program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Air Wash Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Dry mode.
+5. Select Air Wash program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Steam Iron Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Dry mode.
+5. Select Steam Iron program (the indicator light on the program button will flash).
+6. Press the Start/Pause button to start operation.
+Using Wool Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum, fill detergent/softener and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode.
+5. Press the Special Program button to select Wool program (the indicator light on the program button 
+will flash).
+6. Press the Start/Pause button to start operation.
+
+42
+How to Use the Washer Dryer Program (Continue)
+Using Duvet Program
+NOTICE
+● Do not use a laundry net. Otherwise, this will cause a washer dryer to vibrate strongly during dehydration.
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum by following these instructions:
+■ Fold a large cloth, such as duvet, blanket, as shown in the ﬁgure.
+■ Place a cloth into the drum by facing both ends of cloth towards the back of the drum
+Drum
+Facing both ends 
+of cloth towards the 
+back of the drum
+The cloth should not 
+exceed this line.
+3. Fill detergent/softener and then close the door.
+4. Press the Power On/Off button to turn on the power.
+5. Press Wash/Dry Mode button to select Wash mode, Wash/Dry mode or Dry mode.
+6. Press the Special Program button to select Duvet program (the indicator light on the program button 
+will flash).
+7. Press the Start/Pause button to start operation.
+Suitable laundry for Duvet program:
+● Washable Duvet
+– Do not wash duvet with ﬂeece stufﬁng or silk cover.
+– Do not wash with other clothes.
+● Washable Blanket
+– Do not wash wool, long velvet, electric blanket.
+Using Spin Program
+Operation:
+1. Put the laundry in the drum and then close the door.
+2. Press the Power On/Off button to turn on the power.
+3. Press Wash/Dry Mode button to select Wash mode or Wash/Dry mode.
+4. Press the Special Program button to select Spin program (the indicator light on the program button will 
+flash).
+5. Press the Start/Pause button to start operation.
+
+43
+Using Dry only Program
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Dry mode.
+5. Press the Special Program button to select Dry Only program (the indicator light on the program 
+button will flash).
+6. Press the Start/Pause button to start operation.
+Using Tub Wash Program
+Operation:
+1. Open the tap.
+2. Press the Power On/Off button to turn on the power.
+3. Press Wash/Dry Mode button to select Wash mode.
+4. Press the Special Program button to select Tub Wash program (the indicator light on the program 
+button will flash) and then press the Start/Pause button.
+5. The washer dryer is filling with water. When the water surface in the drum is seen, press the 
+Start/Pause button again.
+6. Open the door and fill the washer dryer tub cleaner or chlorine bleach for laundry, and then close 
+the door.
+7. Press the Start/Pause button to start operation.
+Using Rinse&Spin Program *BD-D120GV/BD-D100GV only
+Operation:
+1. Put the laundry in the drum and then close the door.
+2. Press the Power On/Off button to turn on the power.
+3. Press Wash/Dry Mode button to select Wash mode or Wash/Dry mode.
+4. Press the Special Program button to select Rinse&Spin program (the indicator light on the program 
+button will flash).
+5. Press the Start/Pause button to start operation.
+Using Download Program *BD-D120XGV/BD-D100XGV only
+**At the shipment from the factory is set Rinse & Spin program.
+Operation:
+1. Open the tap.
+2. Put the laundry in the drum and then close the door.
+3. Press the Power On/Off button to turn on the power.
+4. Press Wash/Dry Mode button to select Wash mode, Wash/Dry mode or Dry mode.
+5. Press the Special Program button to select Download program (the indicator light on the program 
+button will flash).
+6. Press the Start/Pause button to start operation.
+
+44
+How to Use the Washer Dryer Program (Continue)
+How to use the Auto Self Clean function
+1. Press the Power button to turn on the power.
+2. Select a program.
+3. Press the Auto Self Clean button, and then press the Start/Pause button.
+■ The setting is switched off at the time of shipment from the factory.
+Once it is switched on, the Auto Self Clean function operates every time you do your laundry.
+■ Prior to the ﬁnal spin cycle, the outside of the tub, and the inside of the outer tub are washed to 
+eliminate dirt and mold.
+■ To deactivate the Auto Self Clean function, press the Auto Self Clean button again while the power is on.
+● The Auto Self Clean function runs just before the spin cycle begins in each program.
+● The Auto Self Clean function cannot be set or canceled while the washer dryer is operating.
+● The Auto Self Clean function is automatically canceled when:
+– Rinse Hold is set.
+– No spinning is set.
+● Depending on the type and degree of dirt, some dirt may not be removed by using the Auto Self 
+Clean function.
+● If the washer dryer is seldom used, some dirt may not be removed by using the Auto Self Clean 
+function.
+● To clean the tub more completely, we recommend using the Tub Wash program along with the 
+Auto Self Clean function.
+■ The Auto Self Clean function is deactivated if one of the following programs is selected.
+Æ Page 36-39 : Program Overview 
+How to use the Memory function
+1. Press the Power button to turn on the power.
+2. Select and adjust the program as desired.
+3. Press the Memory button, then the setting is memorized.
+4. Press the Start/Pause button.
+■ Once the setting is saved, the customized program can be selected with just a press of the Memory 
+button.
+■ Customized program can be changed by doing the same procedure.
+
+45
+Convenient Usage
+Press [Auto Self Clean] to change the setting.
+ 
+ Press this button for more than 3 seconds, the remaining time display will show three numbers, 
+as shown below. The number displayed indicates the respective setting.
+ 
+If you do not wish to change the setting, press 
+ and switch off the machine.
+(Example of display)
+Interior lighting setting. (For model BD-D120XGV/BD-D100XGV)
+(0: 3 hours)
+Notification sound settings If you perform an invalid operation.
+(1: On)
+Setting of the wireless LAN function. (For model BD-D120XGV/
+BD-D100XGV) (1 : On)
+Interior lighting setting (For model BD-D120XGV/BD-D100XGV)
+After finishing the operation, the lighting will be on for 5 minutes until the glass door is opened.
+The power does not turn off for three hours until the glass door is opened and closed.
+“5 minutes” is set at the time of shipment from factory, when you want to change the setting please follow 
+the procedure.
+1 Press 
+ to turn on the power.
+2 Press and hold 
+ at least 3 seconds.
+● Numbers are displayed on the remaining time display. 
+3 Press 
+ to setting.
+ 
+The display changes each time when you touch it.
+ 
+0 : 5 minutes (Default)
+1 : Always lit
+2 : Always off
+4 Press 
+ to complete the setting.
+The changed contents are remembered even when the power is turned off. To change the setting, do the 
+same operation.
+
+46
+Convenient Usage (Continue)
+Notiﬁcation sound settings If you perform an invalid operation
+If you perform an invalid operation other than the power [Power On/Off], button, you will be notified with a 
+beeping sound. 
+1 Press 
+ to turn on the power.
+2 Press and hold 
+ at least 3 seconds.
+● Numbers are displayed on the remaining time display. 
+3 Press 
+ to setting.
+ 
+The display changes each time when you touch it.
+ 
+0 : Off
+1 :On (Factory Default)
+4 Press 
+ to complete the setting.
+The changed contents are remembered even when the power is turned off. To change the setting, do the 
+same operation.
+Setting of the wireless LAN function (For model BD-D120XGV/BD-D100XGV)
+You can switch between [Off/On] for the wireless LAN function. 
+When the wireless LAN function is set to [Off], you cannot set the pairing or operate or check the status 
+from a smartphone.
+ 
+※Cannot be set when 
+ on the washer dryer is off or blinking. 
+1 Press 
+ to turn on the power.
+2 Press and hold 
+ at least 3 seconds.
+● Numbers are displayed on the remaining time display. 
+ 
+※Wait until the communication lamp 
+ lights up. 
+Please wait while the light is flashing as it is preparing for communication.
+3 Press 
+ to setting.
+ 
+The display changes each time when you touch it.
+ 
+1 : On (The wireless LAN function) (Factory Default)
+0 : Off (The wireless LAN function)
+4 Press 
+ to complete the setting.
+The changed contents are remembered even when the power is turned off. To change the setting, do the 
+same operation.
+
+47
+When disposing or transferring the washer dryer
+You must erase all registered information to default setting.
+1 Press 
+ to turn on the power.
+2 Press and hold 
+ at least 3 seconds.
+● Numbers are displayed on the remaining time display. 
+3 Press 
+ 3 times.
+ 
+  Is displayed on the remaining time display.
+4  If you press 
+, the display of 
+ disappears and the setting is deleted.
+5 Press 
+ to turn off the power.
+ 
+※If you delete (initialize) all the registered information when the washer dryer is not connected to the 
+wireless LAN router, the settings of the dedicated application will remain. 
+You must also delete the unit from the application. by opening the application Æ Menu 
+ Æ 
+Connection setup Æ Delete Unit Æ Select the unit you want to delete from the application.
+Keeps the laundry ﬂuffy after drying
+After drying, rotate the drum until the laundry is taken out to keep it ﬂuffy. (Maximum approx. 2 hours) 
+While the ﬂuffy clothes is operating, the door is locked, so press the [Start/Pause] button before opening 
+the door.
+Programs that cannot be set.
+"Duvet", "Steam Iron", "Air Wash", "No Tumble Dry", "Tub Dry"
+Contents of Fluffy Clothes operation
+The 12 second stirring operation is performed at 5 minute intervals for about 2 hours. When you press the 
+[Start/Pause] button, the door will be unlocked and exited.
+ lights up. Also,"End" and 
+ the status will blink.
+Finished sound (buzzer)
+Drum stop rotation
+(Approx.5min)
+Drum rotation
+(Approx.12seconds)
+About 2 hours.
+Repleat operation
+Fluffy Clothes Operetion
+● [Off] is set at the time of shipment from factory. When you want to change the setting please follow the 
+prcedure.
+1 Press 
+ to turn on the power.
+2 Press and hold 
+ at least 3 seconds.
+You will be notiﬁed by a display and sound that the setting is compleate.
+Off
+(Factory Default)
+On
+3 Press 
+ to turn off the power.
+
+48
+In Case of Emergency
+In the event of a power outage.
+The washer dryer features a Fully Auto Restart function.
+If the power is shut off part way through a wash, the cycle (wash/rinse/spin) at the time is memorized, and 
+when power is restored, the same cycle automatically restarts from the beginning.
+Emergency door release.
+If the laundry has to be removed in the event of an extended power outage, or in the event of malfunction 
+of the door lock, the washer dryer door can be opened as follows.
+1
+Press 
+ to turn off the power and disconnect the mains plug.
+When the power is on in the event of malfunction of the door lock.
+2
+Open the Drain Cover.
+1  Insert a thin/slim object such as a ﬂat-blade screwdriver or a handle of spoon/
+fork into the slot of the Drain Cover to open it.
+2  Pull out the drain tube and remove the drain plug to drain the water.
+3  Pull the "Door Look Release" downwards. Then you can open the Door of the 
+washer dryer.
+3
+1
+2
+Door Lock Release
+Drain Cover
+Drain plug
+Water receptacle
+Drain tube
+Door
+Pull down and hold
+● If a lot of water remain in the drum, operate as follows.
+1  Press 
+ to turn on the power.
+2 Press 
+ to select the spin program 
+.
+3 Press 
+ to start.
+
+49
+Care and Maintenance
+Care and Maintenance for the machine and drum.
+If the drum is soiled or covered with water droplets, please clean it.
+● Ingre dients in water and detergent may adhere to the surface of the drum and oxidize, causing 
+discoloration.
+If this is a concern, wipe off with a special stainless-steel cleaner.
+● If there is water droplets or dirt on the main machine or detergent or fabric softener accumulate on plastic 
+parts such as the door, or on metal parts, wipe it off with a soft cloth.
+If left unattended, it may cause damage (such as peeling of the display), rusting or breakage.
+● If the glass surface on the inside of the door becomes dirty, wipe it with a damp cloth.
+● Do not use benzine, thinner, cleanser, alkaline detergent, mild alkaline detergent, wax, etc., or scrub with 
+a scrubber.
+● Rust on the drum should be wiped off with a cleanser.
+Do not use a metal scrubber.
+● Stainless steel drums are rust resistant quality, but rust can occur in the following cases:
+– Prolonged contact of hairpins or other objects with the drum, or the use of water contaminated with 
+iron dust or red rust.
+– Leaving chlorine bleach, detergent or fabric softener in the drum for a long period of time.
+● At the end of operation, water may drip from the water inlet into the water supply channel, wipe it off with 
+a soft cloth.
+● If you are concerned about dirt and odor in the drum, operate the [Tub Wash] or [Hot Tub Wash] 
+(For model BD-D120XGV/BD-D100XGV) programs.
+– If you want to operate [Hot Tub Wash] please download from the application to use.
+● Wipe off drain around the door, around the bellow, on the back side, and inside the drum with a soft cloth 
+each time.
+Drain may stick between the bellow and the door, causing water leakage or drain adhering to the 
+laundry.
+– If drain still sticks to the laundry even after wiping it off, run the [Tub Wash (2 or 10 hours)] program.
+Bellow
+Glass surface
+Door
+● Depending on the environmental conditions, there may be condensation on the door and around the 
+door bellow, which can be wiped off if you are concerned.
+● When cleaning the area around the door bellow, do not hang the cloth on the packing.
+This may deform the door seals and cause water leakage.
+
+50
+Care and Maintenance (Continue)
+Care and Maintenance of the Tap water supply.
+If the tap water supply time becomes too long or [C01] appears on the display, please take care of it.
+To prevent water splashing, please follow these steps:
+1
+Close the tap.
+Close
+2
+Drain the water in the water supply hose.
+1 Press 
+ to turn on the power.
+2  Select the "Rapid 15" program.
+※ This is because the water supply operation starts immediately.
+3 Press 
+ and let it run for about 10 seconds.
+The residual water in the water supply hose enters the drum.
+4 Press 
+ to pause operation.
+5 Press 
+ to turn off the power.
+3
+Turn the union nut in the direction of the arrow and disconnect the water 
+supply hose.
+Residual water in the water supply hose may drip. Place a container such as a bucket at the 
+end of the water supply hose, or use a cloth to catch the water.
+Union nut
+4
+Remove any debris from the water inlet ﬁlter with a toothbrush.
+Remove the water inlet filter with pliers and clean it. Do not forget to put the filter back in place 
+after cleaning. Failure to install it may cause the water supply valve to malfunction.
+Pliers
+Water inlet filter
+Toothbrush
+Water inlet filter
+5
+Attach the water supply hose to the water inlet.
+Tighten the union nut securely. If it is loose, it may cause water leakage.
+6
+Open the tap.
+Open
+
+51
+Clean with Hot Tub Wash (*) / Tub Wash program. 
+This program is recommended when you are concerned about the dirt and smell of the drums.
+How to use the program properly.
+Program
+Operating
+time
+In a case like this
+Washing tub cleaner to be used
+Hot Tub 
+Wash (*)
+2 hours
+When the drum is dirty or smelly.
+This operation is recommended when the drum or 
+the laundry is dirty, or when there is an odor in the 
+drum.
+If you want to clean the drum in a short time, we 
+recommend the [Hot Tub Wash] program.
+The Hot Tub Wash program consumes more power 
+than the 10-hour program.
+–
+Tub Wash
+10 hours
+Liquid peroxide – based bleach
+(Please follow the instructions given 
+on its package)
+2 hours
+When you want to reduce the smell of the drum.
+Use of this operation on a regular basis is 
+recommended.
+● Once every 3 to 4 months if you are using the 
+[Auto Self clean] function.
+● Once every 1-2 months if you are not using
+[Auto Self clean] continuously.
+* You can clean the wind path inside the washer 
+dryer.
+Tub Dry
+(Download 
+program)
+1 hours
+To dry the washing and dehydrating tub. 
+Do not use.
+*If you want to operate [Hot Tub Wash] please download from 
+the application to use.
+Please do not put clothes in the 
+drum while using this program.
+How to use.
+CAUTION
+● When using a washing tub cleaner (ensure ventilation).
+● Do not put the washing tub cleaner etc. ﬁrst. If you start with 3L or more of water in the drum, the operation 
+will start after draining.
+[Preparation] Open the tap
+1
+Press 
+ to turn on the power
+2
+If you want to operate "Tub Wash" program, please press 
+.
+● The operating time can be switched by pressing the button.
+Tub Wash (10 hours).
+Tub Wash (2 hours)
+If you want to operate "Hot Tub Wash" program, please select [Download] program.
+● Please set the "Download" program by your application (Smartphone) in advance.
+3
+Close the door and press 
+.
+4
+Water is supplied, and as soon as the water surface is visible in the drum, 
+press the 
+ button again.
+● If you operate "Tub Wash" program, please input the tub cleaner into the drum.
+
+52
+Care and Maintenance (Continue)
+5
+Close the door and press 
+.
+6
+Clean the drain ﬁlter after operation.
+ 
+Æ Page 53 : How to clean the drain ﬁlter
+When using a washing tub cleaner (ensure ventilation)
+● Use chlorine bleach for clothes or chlorine bleach for washing tub.
+● Carefully read the precautions and amount used for washing tub cleaners and various bleaches before 
+using. 
+Ventilate well when using laundry tub cleaners and various bleaches.
+● If the usage amount is not indicated, use approximately 200mL.
+● Do not use oxygen bleach or kitchen bleach. A large amount of bubbles will be generated, which may 
+cause equipment failure or water leakage.
+● When putting it in the drum, be careful not to get it on the surface of the machine. If it does, wipe it off 
+immediately.
+CAUTION
+● When use "Hot Tub Wash" program, do not put the washing tub cleaner because Hazardous gas 
+may be generated.
+Notice of tub cleaning and maintenance time (For model BD-D120XGV/BD-D100XGV)
+If you set the notification from the app, the smartphone will be notified when it is time to clean the tub.
+For more information on setting up notifications, please check the app settings.
+
+53
+Cleaning the drain ﬁlter
+Drain filter
+Filter cover
+ Risk of injury!
+Hot water may come out from the drain tube and drain filter.
+– Do not open the drain ﬁlter when a program is running.
+– Do not clean the drain ﬁlter just after a program using hot water.
+– Do not operate the washer dryer without the drain ﬁlter.
+Preparation
+Perform a spin operation before removing the drain ﬁlter to conﬁrm that the 
+water has been drained.
+Select the Spin program and start to drain remaining water in the drum. Make sure to drain the 
+water first, otherwise a lot of hot water may come out.
+Operate "Spin"
+1 Close the door, press 
+ to turn on the power.
+2 Press 
+ to select the spin program 
+.
+3 Press 
+ to start.
+1
+Open the door and pull out the drain tube.
+Drain filter
+Drain tube
+2
+Remove the drain plug to drain the water.
+Water receptacle
+Drain plug
+
+54
+Care and Maintenance (Continue)
+3
+Remove the drain ﬁlter.
+1 Turn the drain ﬁlter knob about 1 turn to the left.
+2  Slowly pull out the drain ﬁlter toward you.
+● Residual water may come out, so please receive it with a water receiver.
+● Be careful not to let the drain accumulated inside the drain ﬁlter fall inside the main body.
+● If the drain ﬁlter insertion part is dirty, wipe it off with a cloth.
+2
+1
+Drain filter
+On the left
+1 about 1 rotation turn
+Slowly withdraw
+4
+Remove drain and wash away.
+● Remove only foreign matter such as drain without rubbing the rubber packing. If you wipe off 
+the lubricant (white grease) on the rubber packing, it will be difﬁcult to turn the drain ﬁlter.
+If it is very dirty, clean it with a toothbrush or cotton swab.
+5
+Install the drain ﬁlter
+1 Insert the drain ﬁlter as far as it will go.
+2  Turn the knob to the right until it clicks.
+1
+2
+Click to the right.
+Turn until you hear a sound.
+To the back Plug it in.
+6
+Close the Drain ﬁlter cover and the door
+WARNING
+● If the drain ﬁlter or rubber packing is damaged, replace it immediately. It may cause water leakage or malfunction.
+
+55
+Cleaning the liquid detergent and fabric softener dispenser.
+For model : BD-D120XGV/BD-D100XGV
+For model : BD-D120GV/BD-D100GV
+Please take care of it in the following cases.
+● Once every 2 to 3 months (approximate).
+● When changing the type of liquid detergent or fabric softener used.
+● When the automatic input function has not been used for more than a month.
+● When the 
+ display is blinking and the automatic ﬁlling dispenser has not been reﬁlled with liquid detergent or 
+fabric softener for more than a week.
+● When dirt remains on the dispenser mounting part.
+● When the remaining amount is low.
+● When the liquid detergent or fabric softener in the automatic loading dispenser becomes jelly-like.
+Cleaning the liquid detergent and fabric softener dispenser
+For model : BD-D120XGV/BD-D100XGV
+1
+Open the door of the washer dryer.
+2
+Hold the handle of the liquid detergent dispenser or fabric softener dispenser and pull it 
+straight up to remove it.
+● If you tilt the liquid detergent dispenser or fabric softener dispenser, the liquid detergent or fabric softener 
+may spill or drip on the dispenser mounting part. Wipe it off with a soft cloth.
+1
+2
+Door
+Press the 
+button
+Gently pull out the 
+liquid detergent/fabric 
+softener dispenser.
+3
+Clean the dispenser cover.
+1  Open the knob on the dispenser cover, remove it from the claw, and remove the 
+dispenser cover.
+2  Rinse off dirt on the dispenser cover.
+● If it is extremely dirty, soak it in hot water (about 40°C) for about 10 minutes and wipe it off with a 
+damp cloth.
+Dispenser cover
+Knob
+Hook
+
+56
+Care and Maintenance (Continue)
+4
+Clean the cover.
+1  Open the cover, pull it toward you, and remove the hook from the recess.
+2  Rinse off dirt on the cover.
+If it is very dirty, soak it in hot water (about 40°C) for about 10 minutes and wipe it off with a 
+damp cloth.
+Softener cap
+Fabric softener 
+dispenser cover
+Liquid detergent
+dispenser cover
+Hook
+Recess
+* If the softener cap is not installed correctly, it will not flow properly.
+5
+Clean the inside of the dispeser.
+1 Remove ﬂoat cover and ﬂoat from dispeser
+2  Rinse the dirt inside the dispeser
+● Rinse the inside of the dispeser until there is no foaming or sliminess.
+● If it is extremely dirty, soak it in hot water (about 40°C) for about 10 minutes and wipe 
+it off with a damp cloth.
+Liquid detergent/
+Fabric softener dispenser
+Float cover
+Float
+* When you install the float, please check if the light blue side of the float faces down.
+* When installing float cover, push it until you hear a "click".
+6
+Reinstall the dispenser.
+1 Install the dispenser cover.
+Press until you hear a "click".
+2  Install the dispenser to the washer dryer.
+If it is not installed securely, it will not be automatically charged during operation and may 
+cause liquid detergent or fabric softener to leak.
+
+57
+Cleaning the liquid detergent and fabric softener route.
+For model : BD-D120XGV/BD-D100XGV
+After cleaning the liquid detergent and fabric softener dispenser, clean the liquid detergent/fabric softener 
+route. Set the time to [4 minutes] if you are using automatic loading continuously or to [9 hours] if you are 
+not using automatic loading continuously.
+Cleaning the liquid detergent route.
+[Preparation] Open the tap.
+1
+Open the cover of the liquid detergent dispenser and ﬁll the dispenser with hot 
+water (about 40°C).
+Fill with the hot water up to [Max] mark.
+2
+Close the cover of the liquid detergent dispenser.
+3
+Follow the instructions below to start the cleaning operation.
+You cannot use the fabric softener and setting at the same time.
+1 Press 
+ to turn on the machine.
+2 Press 
+ for at least 3 seconds.
+Press and hold the button after the tone and the number will appear in the remaining time 
+display.
+3 Press 
+ and select [4 minutes] or [9 hours].
+Each time you press the button, the display switches between [More] and [Less] and the 
+time will be shown in the remaining time display.
+4
+Press 
+ to start the machine.
+After the time set above has elapsed, the machine will beep and turn off automatically.
+
+58
+Care and Maintenance (Continue)
+Cleaning the fabric softener route.
+[Preparation] Open the tap.
+1
+Open the cover of the fabric softener dispenser and ﬁll the dispenser with hot 
+water (about 40°C).
+Fill with the hot water up to [Max] mark.
+2
+Close the cover of the fabric softener dispenser.
+3
+Follow the instructions below to start the cleaning operation.
+You cannot use the liquid detergent and setting at the same time.
+1 Press 
+ to turn on the machine.
+2  Press 
+ for at least 3 seconds.
+Press and hold the button after the tone and the number will appear in the remaining time 
+display.
+3  Press 
+ and select [4 minutes] or [9 hours].
+Each time you press the button, the display switches between [More] and [Less] and the 
+time will be shown in the remaining time display.
+4
+Press 
+ to start the machine.
+After the time set above has elapsed, the machine will beep and turn off automatically.
+After cleaning, remove the liquid detergent dispenser or softener dispenser, discard any remaining water 
+and wipe the inside of the dispenser and the area around the dispenser mounting part thoroughly with a 
+soft cloth.
+
+59
+Cleaning the liquid detergent and fabric softener dispenser
+For model : BD-D120GV/BD-D100GV
+1
+Open the door of the washer dryer.
+2
+Hold the handle of the liquid detergent dispenser or fabric softener dispenser 
+and pull it straight up to remove it.
+● If you tilt the liquid detergent dispenser or fabric softener dispenser, the liquid detergent or 
+fabric softener may spill or drip. Wipe it off with a soft cloth.
+1
+2
+Press the 
+button
+Gently pull out the 
+liquid detergent/fabric 
+softener dispenser.
+Door
+3
+Clean the inside of the dispenser.
+Rinse the dirt inside the dispenser.
+● Rinse the inside of the dispenser until there is no foaming or sliminess.
+● If it is extremely dirty, soak it in hot water (about 40°C) for about 10 minutes and wipe it off 
+with a damp cloth.
+Pull up
+Softener cap
+Powder Detergent/
+Fabric Softener dispenser
+* If the softener cap is not installed correctly, it will not flow properly.
+4
+Reinstall the dispenser to the washer dryer.
+
+60
+Troubleshooting
+In this case
+Check here
+I want to use my 
+mobile router.
+Mobile routers are not guaranteed to work.
+Some may not work even if they support IEEE802.11b/g/n (2.4GHz band only).
+I want to use 
+the App without 
+registering.
+To use the App, Please register to use through the application from your 
+smartphone.
+I want to log 
+in to multiple 
+smartphones using 
+the same login ID.
+You can only log in to the App on one smartphone per login ID. If you log in from 
+more than one smartphone using the same login ID, the smartphone logged in 
+first will be logged off.
+The washer dryer 
+cannot be paired 
+with a smartphone.
+Please make sure that you have an appropriate condition for wireless LAN 
+connection between your washer dryer and your smartphone.Æ (p. 19)
+Make sure that the wireless LAN function of the washer dryer is set to “On 
+(The wireless LAN function)”
+Make sure that the (communication lamp) ｢ 
+ 」on the washer dryer is lit.
+Make sure that your wireless LAN router is switched on.
+Please check your wireless LAN router's instruction manual and turn it on.
+Make sure that the SSID and password (e.g., "encryption key" or "security key") 
+of your wireless LAN router are correct.
+Make sure that your wireless LAN router is not in stealth mode (SSID hidden). 
+Please disable the stealth mode before pairing.
+Please refer to your wireless LAN router's user manual for how to disable the 
+stealth mode.
+After pairing, please return to the stealth mode setting with your wireless LAN 
+router.
+Pairing cannot be performed when MAC address filtering is set on the wireless 
+LAN router.
+Please check the instruction manual for your wireless LAN router and cancel the 
+MAC address filtering setting before pairing.
+To set the MAC address filtering again, please register the washer dryer's MAC 
+address to the wireless LAN router after pairing is completed. For the MAC 
+address of the washer dryer, please refer to "Checking the MAC address" on 
+page 32.
+Microwave ovens that use the 2.4GHz band or devices that use Bluetooth in the 
+vicinity may cause a temporary interruption or slowdown in communication.
+
+61
+In this case
+Check here
+Unable to pair the 
+washer dryer with a 
+smartphone.
+If the washer dryer and the wireless LAN router are far apart, the signal may be 
+weak.
+Please move the wireless LAN router closer to the washer dryer or use a 
+repeater for the wireless LAN router.
+Pairing can only be carried out with one device at a time.
+Do not pair with more than one smartphone at the same time.
+You can only pair up to 5 smartphones with your washer dryer.
+With the paired smartphones, delete the unwanted registrations from "Menu", 
+"Connection Settings", "Name settings", and "Check/delete registered users" in 
+the application.
+When pairing the smartphone with the washer dryer, after selecting the SSID of the 
+washer dryer, the message "Your smartphone is not connected with the router" may 
+appear. In this case, the pairing may fail. You may be able to proceed with pairing by 
+doing the following:
+● If you see the "Your smartphone is not connected with the router" message, 
+select the router that you want to connect from Wi-Fi setting in your 
+smartphone.
+If this is not the case, please turn off your washer dryer, smartphone, and 
+wireless LAN router, wait a few moments and then turn them back on again.
+Easy connection 
+fails.
+If pairing fails without a "
+" mark in 【Step 1】 to 【Step 2】 on the application screen 
+display, please try pairing again, paying attention to the following information.
+If you do not get a "
+" mark on 【Step 1】 
+● When you press the wireless connection button on the wireless LAN router, 
+make sure it is connected to the 2.4GHz band.
+For the wireless LAN router’s status, when you press the wireless connection 
+button, please refer to the instruction manual of the wireless LAN router.
+● When you change the washer dryer to pairing mode, make sure that 
+"Pr 1" is ﬂashing.
+If "Pr 1" is lit instead of ﬂashing, press the "Remote" button on the washer 
+dryer.
+● Make sure that your smartphone is connected to the wireless LAN router to 
+which the washer dryer is connected.
+On the App screen, check that the SSID of the wireless LAN router to which 
+your smartphone is connected is correct. If it is not, change the connection 
+point in the Wi-Fi settings of your smartphone.
+● After pressing the wireless connection button on the wireless LAN router and 
+changing the washer dryer to pairing mode, check that the (communication 
+lamp) ｢ 
+ 」on the washer dryer changes from ﬂashing to lit.
+If the (communication lamp) ｢ 
+ 」does not light up, please check the details 
+described in the section "Unable to operate the machine from a smartphone".
+If you do not get a "
+" mark in 【Step 2】
+● Depending on your wireless LAN router's conﬁguration and environment, the 
+connection may be unstable and fail to connect.
+● Make sure that the (communication lamp) ｢ 
+ 」on the washer dryer is lit.
+If (communication lamp) ｢ 
+ 」is not lit, please check the information in the 
+section "Unable to operate the device from a smartphone".
+
+62
+In this case
+Check here
+Manual connection 
+fails.
+If pairing fails without a "
+" in 【Step 1】 to 【Step 4】 on the application screen, 
+please try pairing again, paying attention to the following information.
+If you do not get a "
+" mark in 【Step 1】 
+● Your smartphone may not have been able to connect to the washer dryer's 
+SSID.
+If a message about the network connection is displayed give you select the 
+SSID of the washer dryer in your smartphone's Wi-Fi settings to connect to 
+the SSID of the washer dryer.Æ (p.25)
+※ Depending on your smartphone model and operating system.
+If you do not get a "
+" mark in 【Step 2】 
+● Your smartphone may not have been able to reconnect to your wireless LAN 
+router.
+Please go to the Wi-Fi settings on your smartphone and connect to the SSID 
+of the wireless LAN router that you want to connect your washer dryer. 
+Æ (p.24)
+If you do not get a "
+" mark in 【Step 3】 
+● Depending on your wireless LAN router's settings and environment, the 
+connection may be unstable and fail to connect.
+Please check the information in the section "I cannot operate the device from 
+my smartphone."
+If I do not get a "
+" mark in 【Step 4】 
+● The washer dryer may not be connected to the wireless LAN router.
+Ensure the SSID of the wireless LAN router to which your smartphone is 
+connected is in the 2.4GHz band when pairing. Æ (p.24)
+● Please make sure that you have entered the correct password ("encryption 
+key" or "security key") for your wireless LAN router in the application. Æ (p.24)
+I do not know the 
+SSID or password 
+for my wireless LAN 
+router.
+Check the instruction manual of your wireless LAN router.
+The password may be referred to as "encryption key" or "security key" 
+depending on your wireless LAN router's make and model.
+Cannot put remote 
+control in standby 
+state.
+Make sure that your wireless LAN router is switched on.
+Please refer to your wireless LAN router's instruction manual and turn it on.
+You will not be able to put in remote control standby mode unless you have 
+completed the pairing settings. Æ (p.29)
+Unable to control 
+the device from my 
+smartphone.
+Unable to accept 
+operation.
+The washer dryer must be in the remote-control standby mode to operate the 
+machine from your smartphone.Æ (p.29)
+If the washer dryer is running or paused, you cannot operate it from your 
+smartphone.
+The operating status 
+of the washer dryer 
+is different from 
+that indicated in the 
+push notiﬁcation.
+Depending on the server's state and the mode of communication between the 
+washer dryer and the smartphone, the washer dryer's operating status may be 
+notified later.
+Troubleshooting (Continue)
+
+63
+In this case
+Check here
+I do not receive any
+push notiﬁcations.
+When the (communication lamp) ｢ 
+ 」on the washer dryer is blinking, the 
+machine is preparing for communication, and you will not receive any push 
+notifications.
+Immediately after switching on the washer dryer, it is in the process of preparing 
+for communication, so please wait a moment.
+Make sure you have set up notifications for the App in the Settings section of 
+your smartphone.
+Make sure your notifications are set up in the App's 'Notification settings'.
+The status 
+displayed in the App 
+is different from 
+the behavior of the 
+washer dryer.
+Depending on the server's state and the mode of communication between the 
+washer dryer and the smartphone, the display on the application may differ from 
+the washer dryer's operating status.
+The time remaining 
+displayed in the App 
+is different from 
+the time remaining 
+displayed on the 
+device.
+Depending on the state of the server and the communication between the 
+washer dryer and the smartphone, the display on the application may differ from 
+the display of the remaining time on the washer dryer.
+I want to change my 
+wireless LAN router.
+To change the wireless LAN router to which the washer dryer is connected, tap 
+the "Menu" button on the application, select "Connection Settings", and then 
+"Network Settings."
+Follow the on-screen instructions.
+If you are unable to change the wireless LAN router, please also check "Unable 
+to pair the washer dryer with a smartphone"
+
+64
+Troubleshooting (Continue)
+Problem
+Possible Cause
+Solution
+Door cannot be 
+opened.
+● There is still some water in the 
+washer dryer.
+● Child lock may be activated.
+● Washer dryer may be switched off 
+before the door lock is released.
+● Washer dryer may be using the 
+remote function, the door will be 
+locked. (For model BD-D120XGV/
+BD-D100XGV)
+● When the inside of the drum is 
+hot due to drying operations, a 
+cooling operation is used to cool the 
+temperature down. 
+● Run the Drain program to drain 
+water.
+● Deactivate the child lock. 
+(See page 16)
+● Push the Power button to switch 
+power on. The door lock will be 
+released if there is no water in the 
+drum.
+● Deactivate "Remote function"
+● Wait until the inside of the drum 
+cools down
+Buttons do not 
+work.
+● Child lock may be activated.
+● Settings cannot be changed while a 
+program is in progress.
+● Deactivate the child lock. 
+(See page 16)
+Water is not 
+supplied.
+● The water tap may not be turned on.
+● The water supply hose may be 
+frozen.
+● The water supply hose may be 
+kinked or pinched.
+● The water supply ﬁlter may be 
+clogged.
+● Turn on the water tap.
+● Make sure that the water supply 
+hose is not frozen.
+● Straighten the water inlet hose.
+● Clean the water inlet ﬁlter. 
+(See page 50)
+Displayed remaining 
+time changes.
+● Washing time may be prolonged 
+if the load is unbalanced, as the 
+washer dryer tries to correct the 
+imbalance.
+● Washing time may be prolonged 
+when there is too much foam, as the 
+additional action of eliminating it is 
+necessary.
+● The remaining time is continually 
+corrected and may change during the 
+program.
+● This is not a malfunction.
+● Use the appropriate amount of 
+detergent.
+● This is not a malfunction.
+There’s no foam or 
+hardly any foam.
+● The amount of foam varies 
+depending on the temperature, level 
+of soiling and water hardness.
+● Detergent may remain undissolved if 
+it is poured directly into the drum.
+● Use the appropriate amount of 
+detergent.
+There’s a lot of 
+foam.
+● You may have used too much 
+detergent.
+● The amount of foam varies 
+depending on the temperature, level 
+of soiling and water hardness.
+● Use the appropriate amount of 
+detergent.
+Detergent in the 
+dispenser 
+ is not 
+washed away.
+● You may not have selected the 
+Prewash option.
+● The detergent in the dispenser 
+ is 
+for prewash only.
+● If you are using prewash, push the 
+Prewash button.
+
+65
+Problem
+Possible Cause
+Solution
+Rinsing begins 
+before spinning 
+ﬁnishes.
+● If there is imbalance in the drum, 
+rinsing restarts automatically to 
+correct it for safety reasons.
+● This is not a malfunction.
+The drum stops and 
+rotates repeatedly 
+during spin.
+● If there is imbalance in the drum, 
+the washer dryer tries to correct the 
+imbalance by repeatedly rotating 
+and stopping.
+● This is not a malfunction.
+Spin cycle 
+repeatedly starts 
+and stops.
+● Intermittent spinning of the tub helps 
+the spin process to operate quietly.
+● The laundry may be too light.
+● Add one or two bath towels to the 
+drum.
+Foam remains on 
+the door or the door 
+seal.
+● You may have used too much 
+detergent.
+● Laundry is new or not that soiled.
+● Use the appropriate amount of 
+detergent.
+Fabric softener 
+overﬂows.
+● You may have exceeded the max.
+level of softener in the fabric 
+softener dispenser 
+.
+● Do not pour in more than the max. 
+level of softener.
+Fabric softener 
+remains.
+● The softener cover may have come 
+out.
+● Firmly set the softener cover on the 
+softener dispenser.
+There’s detergent 
+powder residue 
+in the detergent 
+dispenser.
+● You may have used too much 
+detergent.
+● You may have poured detergent in 
+the detergent dispenser when it was 
+wet. Wipe the water away before 
+adding detergent.
+● Use the appropriate amount of 
+detergent.
+● Wipe the water away before adding 
+detergent.
+The washer dryer 
+switches off during 
+operation.
+● There may be noise from other 
+electrical appliances nearby such as 
+a TV, a radio, etc.
+● The motor may be locked due to 
+overload, the clothes being trapped 
+in the rubber seal, etc.
+● Unplug the power cord and plug 
+in again. Then select a program 
+and start. Do not place electrical 
+appliances close to the washer 
+dryer.
+● This is not a malfunction. Wait for 
+about one hour and restart the 
+program.
+Odor in the washer 
+dryer
+● Rubber parts may give off a smell 
+when you ﬁrst start using the 
+washer dryer.
+● There may be mold, dirt or 
+detergent residue on the drum.
+● The smell goes away over time.
+● Run the Tub Wash program.
+Unsatisfactory 
+washing results
+● You may have used too little 
+detergent.
+● You may have poured detergent 
+directly into the drum.
+● Use the appropriate amount of 
+detergent.
+● Pour detergent in the appropriate 
+dispenser.
+
+66
+Troubleshooting (Continue)
+Problem
+Possible Cause
+Solution
+Unusual noise or 
+vibration
+● The transport bolts may not have been 
+removed.
+● The washer dryer may be installed on 
+a sloping or unstable surface.
+● There may be foreign objects inside 
+the drum.
+● Remove the transport bolts 
+before using.
+● Install the washer dryer on a 
+horizontal, stable surface.
+● Remove foreign objects such as 
+coins, pins, etc. from the drum.
+Noise during drain 
+cycle
+● This is normal. There may be noise 
+when the drain pump is on.
+● This is not a malfunction.
+There’s the sound 
+of water when the 
+drum is rotated 
+manually.
+● The sound of water ﬂowing when 
+the drum is turned by hand when the 
+machine is not running. This is the 
+sound of the water in the balance ring, 
+which is used to balanced.
+● This is not a malfunction.
+Tapping noise 
+comes out at spin 
+start.
+● This is normal. Tapping sound is 
+generated when laundry touches to the 
+laundry protection bulge on the laundry 
+inlet.
+● This is not a malfunction.
+Dispenser is wet.
+● In some environmental or usage 
+conditions, Dispenser may get wet due 
+to condensation.
+● This is not a malfunction.
+Water remains in 
+washer dryer before 
+initial use.
+● There may be drops of water or 
+condensation in the washer dryer 
+due to the factory inspection prior to 
+shipment.
+● This is not a malfunction.
+Unusual sounds 
+occur during drying 
+operations.
+● The fan rotation speed is adjusted 
+during drying operations, causing the 
+sound to ﬂuctuate.
+● This is not a malfunction.
+The drain outlet 
+makes a noise 
+during drying 
+operations.
+● This is the sound of moist air being 
+expelled during drying operations.
+● This is not a malfunction.
+The noise increases 
+after the operation 
+ﬁnishes.
+● This is the sound of the machine 
+checking whether the fan is operating.
+● This is not a malfunction.
+
+67
+Problem
+Possible Cause
+Solution
+The upper right side 
+of the machine is 
+warm.
+● Are you running a drying operation?
+The dryer’s heater is located in the 
+upper right side of the machine and 
+may cause that area to be warm during 
+drying operations.
+● This is not a malfunction.
+Drying operation
+time is long.
+● Is the drying load large?
+● Is the tap turned on?
+Tap water is used, even during 
+dry-only operations. Lack of a water 
+supply may prolong drying time or 
+cause operations to ﬁnish while the 
+laundry is only half dry.
+● If the water temperature is high, The 
+dehumidiﬁcation efﬁciency of the 
+clothes is reduced and the operating 
+time will be longer.
+● Is the water supply inlet’s ﬁlter 
+clogged?
+If the ﬁlter is clogged, the water supply 
+will not be smooth.
+● Is the drain hose installed properly?
+If proper drainage is not possible, 
+proper drying operation will not be 
+possible.
+● Has the laundry been spun?
+Drying insufﬁciently spun laundry 
+may prolong drying time or cause 
+operations to ﬁnish while the laundry is 
+only half dry.
+● Dust may have accumulated in the 
+wind path inside the washer dryer.
+● Reduce the number of items. 
+Drying thick items and thin 
+items separately will reduce the 
+operation time.
+● Turn on the tap before starting 
+the operation. In addition, make 
+sure that a water outage has not 
+occurred
+● Recommended, the water 
+temperature during drying should 
+be 30°C or less.
+● Remove any debris. 
+(See page 50)
+● Install the drain hose properly. 
+(See page 13)
+● Run drying operations after 
+spinning the laundry.
+● Use the "Tub Wash" program to 
+remove dust.
+The remaining time 
+indicator blinks and 
+does not decrease 
+during drying 
+operations.
+● This occurs automatically when the 
+machine detects that the laundry is not 
+sufﬁciently dry.
+● The remaining time indicator will 
+blinking during the cool down process.
+● The remaining time indicator is 
+displayed as "End" and blinking during 
+the laundry ﬂuffy process after drying.
+● This is not a malfunction.
+Odors.
+● Did you leave laundry inside the drum 
+for long periods after operations?
+Freshly dried or warm half-dried 
+laundry may give off the smell of 
+detergent and other odors.
+● Leaving laundry inside the drum 
+after washing or leaving half-
+dried laundry may result in odors.
+Remove laundry immediately 
+after operations ﬁnish.
+
+68
+Troubleshooting (Continue)
+Problem
+Possible Cause
+Solution
+Uneven or 
+insufﬁcient drying.
+● Does the wash load include a lot 
+of items that tangle easily, such as 
+trousers and long-sleeve shirts?
+If laundry is dried in a tangled state, 
+uneven drying may occur.
+● Did you spin the laundry before 
+running the drying operation?
+If you dry laundry that has not 
+been spun, the laundry may not 
+be completely dry when the drying 
+operation ﬁnishes.
+● Is the drain outlet clogged?
+Lint clogs in the drain outlet and drain 
+hose can affect the drying operation.
+● Drying synthetic or blended garments 
+on the Cotton program may weaken 
+the dryness.
+● If the water temperature is high, The 
+dehumidiﬁcation efﬁciency of the 
+clothes is reduced and the operating 
+time will be longer.
+● Is the tap turned on?
+If the tap is not turned on, the ability 
+to dehumidify clothing will be reduced 
+and the drying efﬁciency may be 
+weakened.
+● Dust may have accumulated in the 
+wind path inside the washer dryer.
+● If you feel that the dryness is weak, try 
+setting Extra Dry in the Dry Option.
+● When washing items that tangle 
+easily, untangle the laundry 
+manually after the spin cycle, and 
+then run the drying operation.
+● When drying wet laundry, run the 
+spin cycle once before starting 
+the drying operation. 
+(See page 42 : Using Spin 
+Program)
+● Check the drain outlet and drain 
+hose, and remove any lint or 
+debris.
+● Please use the AI Wash, Spin or 
+Dry Only program.
+● Recommended, the water 
+temperature during drying should 
+be 30°C or less.
+● Make sure to turned on the tap.
+● Use the "Tub Wash" program to 
+remove dust.
+Wrinkles after 
+drying.
+● Did you dry the laundry in a tangled 
+state?
+● Did you dry items that wrinkle easily?
+● Is the wash load large?
+● Are you leaving laundry inside the 
+drum for long periods after operations?
+● If wrinkles are a concern, 
+untangle the laundry manually 
+and smooth out wrinkles after 
+the spin cycle, and then run the 
+drying operation.
+● Use the Fluffy Clothes function.
+(See page 47)
+● Operation with the Steam Iron 
+program.
+(See page 41 : Using Steam Iron 
+Program)
+● Follow the maximum drying 
+capacity of each programme.
+(See page 36-39)
+● Remove laundry immediately 
+after the drying operations ﬁnish. 
+The weight of other laundry may 
+cause wrinkles.
+
+69
+Error Codes
+Code
+Description
+Possible Cause
+Solution
+C01
+No water supply.
+● Water tap may not be turned on.
+● Water inlet ﬁlter may be clogged.
+● Water line or water hose may be frozen.
+● Water supply may be cut off.
+Check water tap, water inlet filter, 
+water line and water hose.
+C02
+No water drain.
+● Drain hose or drain pump may be clogged.
+● Drain hose may be kinked or frozen.
+● Drain hose may not be set correctly.
+● Height of the drain outlet may be too high.
+Check drain hose, drain pump 
+and drain outlet.
+If C02 still appears after 
+removing the possible cause, 
+please contact your local service 
+center for repair.
+C04
+Can not spin 
+(Laundry is 
+unbalanced).
+● Clothes may be imbalanced in the drum.
+● You may be washing only one heavy item 
+such as a cotton blanket or jeans, or small 
+items in a laundry net.
+● You may be washing too many large items 
+such as bed sheets.
+● The washer dryer may be installed on a 
+slanting ﬂoor or may not be level.
+● You may be washing waterproof or antislip 
+treated items.
+ 
+Æ Page 26 : Before You Start Washing 
+(Sorting of the laundry)
+Add a few clothes to the drum. 
+(Spinning only one item may 
+result in imbalance.)
+C06
+* Tub Wash 
+is Off
+Drying time over
+● Dust may have accumulated in the wind 
+path inside the washer dryer.
+● Clothes may be tangled.
+● Water tap may not be turned on.
+● The drain hose may not be set correctly.
+● The temperature of mains water is too 
+high.
+Use the "Tub Wash" program to 
+remove dust.
+Loosen the laundry if entangled.
+Check water tap, drain hose.
+It is recommended to perform 
+spin operation at the maximum 
+rotation speed before drying.
+C06
++
+Tub Wash
+Cleaning inside 
+the tub is required
+● Dust may have accumulated in the wind 
+path inside the washer dryer.
+● Did you operate in Dry mode 4 times to 
+continue?
+Use the "Tub Wash" program to 
+remove dust.
+Avoid operating in Dry mode 
+more than 3 times to continue, 
+may cause dust to accumulate.
+C08
+The door is open.
+● The door may be open.
+● The door may not be closed completely.
+Check the door and close firmly.
+C09
+The door will not 
+unlock.
+● Laundry may be exceeded rated load and 
+door is pushed from inside.
+Switch power off and press the 
+door to close tightly. Hold that 
+position and switch power on, 
+and wait until the door lock is 
+released.
+C18
+Can not spin 
+(No drain or Many 
+bubble).
+● The drain hose may not be set correctly.
+● There may be too much foam in the drum.
+Same as in C02 & C20.
+C19
+Capacity over.
+● Laundry may exceed rated capacity.
+See page 37, 39 for max. load of 
+each program.
+C20
+Drum does not 
+rotate.
+● There may be too many clothes.
+● Clothes may be tangled.
+● There may be too much foam in the drum.
+● The power cord may be extended too far.
+● There may be other equipment connected 
+to the same power socket.
+To eliminate the excessive foam, 
+switch off the washer dryer and 
+wait for about 30 mins, then 
+switch on again and select Rinse 
+& Spin without adding detergent.
+C30
+Water ﬂows out 
+from drain hose 
+while washing.
+● Drain hose end is set lower than 60 cm.
+See page 11 for proper height on 
+drain hose setting.
+C42
+(*)
+Failed to update 
+the machine 
+software
+● Software update failed.
+Please unplug and the power 
+supply.
+(*) For model BD-D120XGV/BD-D100XGV
+
+70
+Speciﬁcations
+Model
+BD-D120XGV
+Power supply
+See the rating plate attached to the rear of the washer
+Water pressure
+0.03-0.8 MPa (0.3-8 kgf/cm2)
+Dimensions
+W 600 mm. x D 650 mm. x H 850 mm.
+Weight
+72 kg.
+Model
+BD-D100XGV
+Power supply
+See the rating plate attached to the rear of the washer
+Water pressure
+0.03-0.8 MPa (0.3-8 kgf/cm2)
+Dimensions
+W 600 mm. x D 650 mm. x H 850 mm.
+Weight
+72 kg.
+Model
+BD-D120GV
+Power supply
+See the rating plate attached to the rear of the washer
+Water pressure
+0.03-0.8 MPa (0.3-8 kgf/cm2)
+Dimensions
+W 600 mm. x D 650 mm. x H 850 mm.
+Weight
+72 kg.
+Model
+BD-D100GV
+Power supply
+See the rating plate attached to the rear of the washer
+Water pressure
+0.03-0.8 MPa (0.3-8 kgf/cm2)
+Dimensions
+W 600 mm. x D 650 mm. x H 850 mm.
+Weight
+72 kg.
+
+71
+Memo
+ 
+
+3WPL147363
